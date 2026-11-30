@@ -8,7 +8,7 @@ Ham radio software developed by Oliver Bross, OM0RX. Downloads are on the [Relea
 | **rdLog** | Logbook: logging, DX cluster, awards, contests, station control | soon | soon | soon |
 | **rdCluster** | DX cluster client with logbook status for every spot | soon | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdCluster-2.0.0) | |
 | **rdCat** | CAT and rigctld bridge for FlexRadio and SmartLink | | soon | |
-| **rdBridge** | Two-way sync between RUMlog and Wavelog | | soon | |
+| **rdBridge** | Two-way sync between RUMlog and Wavelog | | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdBridge-2.0.0) | |
 | **rdAgent** | Remote station agent for transceiver, amplifier and tuner | soon | | |
 | **rdNexus** | All-mode operations centre (free, GPL, [source](https://github.com/Red-Dingo-Ham-Radio-Software/om0rx-rdNexus)) | soon | soon | soon |
 
