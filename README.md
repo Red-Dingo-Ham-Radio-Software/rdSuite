@@ -1,6 +1,6 @@
 # rdSuite: Red Dingo Ham Radio Software
 
-Ham radio software developed by Oliver Bross, OM0RX. Downloads are on the [Releases](https://github.com/oliverbross/rdSuite/releases) page; this repository holds no source code.
+Ham radio software developed by Oliver Bross, OM0RX. Downloads are on the [Releases](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases) page; this repository holds no source code.
 
 ## rdSkimmer (Windows)
 
@@ -12,7 +12,7 @@ Ham radio software developed by Oliver Bross, OM0RX. Downloads are on the [Relea
 - **Listen** with two receivers (RX1 / RX2): CW, SSB, AM and FM, with filters, noise blanker and left/centre/right audio.
 - **N1MM+ spectrum**, IQ recording and playback of recordings.
 
-Download `rdSkimmer-<version>-setup.exe` from the [latest release](https://github.com/oliverbross/rdSuite/releases/latest) and run it. No administrator rights are needed. It replaces an earlier OM0RX-xSkimmer and keeps its settings.
+Download `rdSkimmer-<version>-setup.exe` from the [latest release](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/latest) and run it. No administrator rights are needed. It replaces an earlier OM0RX-xSkimmer and keeps its settings.
 
 ## Registration
 
