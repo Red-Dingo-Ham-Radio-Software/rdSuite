@@ -2,6 +2,16 @@
 
 Ham radio software developed by Oliver Bross, OM0RX. Downloads are on the [Releases](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases) page; this repository holds no source code.
 
+| Program | What it does | Windows | macOS | Linux |
+|---|---|---|---|---|
+| **rdSkimmer** | CW skimmer for FlexRadio, TCI radios and receive-only SDRs | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.0.0) | | |
+| **rdLog** | Logbook: logging, DX cluster, awards, contests, station control | soon | soon | soon |
+| **rdCluster** | DX cluster client with logbook status for every spot | soon | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdCluster-2.0.0) | |
+| **rdCat** | CAT and rigctld bridge for FlexRadio and SmartLink | | soon | |
+| **rdBridge** | Two-way sync between RUMlog and Wavelog | | soon | |
+| **rdAgent** | Remote station agent for transceiver, amplifier and tuner | soon | | |
+| **rdNexus** | All-mode operations centre (free, GPL, [source](https://github.com/Red-Dingo-Ham-Radio-Software/om0rx-rdNexus)) | soon | soon | soon |
+
 ## rdSkimmer (Windows)
 
 **rdSkimmer by OM0RX** is a CW skimmer. It takes the wideband IQ of your radio, finds every CW signal in the panadapter, decodes each one with a neural decoder, and works out who is calling CQ. Everything shows on a band map, a signal list and a spot list.
