@@ -1,0 +1,29 @@
+# rdSuite: Red Dingo Ham Radio Software
+
+Ham radio software developed by Oliver Bross, OM0RX. Downloads are on the [Releases](https://github.com/oliverbross/rdSuite/releases) page; this repository holds no source code.
+
+## rdSkimmer (Windows)
+
+**rdSkimmer by OM0RX** is a CW skimmer. It takes the wideband IQ of your radio, finds every CW signal in the panadapter, decodes each one with a neural decoder, and works out who is calling CQ. Everything shows on a band map, a signal list and a spot list.
+
+- **Radios:** FlexRadio (SmartSDR / Maestro, DAX IQ), TCI radios (SunSDR / ExpertSDR, ANAN / Thetis, AetherSDR), and receive-only SDRs: RTL-SDR, Airspy HF+, Hermes-Lite 2, MSi2500 boards and SDRplay RSPs. USB drivers come with the installer.
+- **Spots** go to a local telnet cluster for your logger (N1MM+, xLog and others), optionally to a DX cluster, and optionally onto the radio's own panadapter. Spots are placed on the carrier and checked against the Reverse Beacon Network.
+- **Your log:** with xLog, new-one, new-band and confirmation status show next to each call. The QRZ.com details of the selected station are shown as well.
+- **Listen** with two receivers (RX1 / RX2): CW, SSB, AM and FM, with filters, noise blanker and left/centre/right audio.
+- **N1MM+ spectrum**, IQ recording and playback of recordings.
+
+Download `rdSkimmer-<version>-setup.exe` from the [latest release](https://github.com/oliverbross/rdSuite/releases/latest) and run it. No administrator rights are needed. It replaces an earlier OM0RX-xSkimmer and keeps its settings.
+
+## Registration
+
+The programs are free. Each runs without limits for **seven days**. After that it asks for a free registration with your callsign, so the author knows how many people use it.
+
+1. In the program choose **Help → Registration** (or use [rdsuite.om0rx.com/register](https://rdsuite.om0rx.com/register)) and enter your callsign, name and e-mail.
+2. When your callsign and name match QRZ.com, the code comes by e-mail within minutes. Otherwise it is checked by hand, usually within a day or two.
+3. Paste the code (it starts with `RD1-`) into the program once. It does not expire.
+
+## Support
+
+E-mail [oliver@om0rx.com](mailto:oliver@om0rx.com). Website: [rdsuite.om0rx.com](https://rdsuite.om0rx.com).
+
+rdSkimmer is part of rdSuite, ham radio software developed by Oliver OM0RX.
