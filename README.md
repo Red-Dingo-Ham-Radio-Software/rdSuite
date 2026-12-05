@@ -9,7 +9,7 @@ Ham radio software developed by Oliver Bross, OM0RX. Downloads are on the [Relea
 | **rdCluster** | DX cluster client with logbook status for every spot | soon | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdCluster-2.0.0) | |
 | **rdCat** | CAT and rigctld bridge for FlexRadio and SmartLink | | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdCat-2.0.0) | |
 | **rdBridge** | Two-way sync between RUMlog and Wavelog | | [2.0.1](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdBridge-2.0.1) | |
-| **rdAgent** | Remote station agent for transceiver, amplifier and tuner | soon | | |
+| **rdAgent** | Remote station agent for transceiver, amplifier and tuner | [3.10.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.10.0) | | |
 | **rdNexus** | All-mode operations centre (free, GPL, [source](https://github.com/Red-Dingo-Ham-Radio-Software/om0rx-rdNexus)) | soon | soon | soon |
 
 ## rdSkimmer (Windows)
@@ -24,6 +24,29 @@ Ham radio software developed by Oliver Bross, OM0RX. Downloads are on the [Relea
 
 Download `rdSkimmer-<version>-setup.exe` from the [latest release](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/latest) and run it. No administrator rights are needed. It replaces an earlier OM0RX-xSkimmer and keeps its settings.
 
+## rdAgent (Windows)
+
+**rdAgent by OM0RX** is the remote station agent for a FlexRadio FLEX-8400 with an Elecraft KPA500 amplifier and KAT500 tuner. It runs on the Windows PC beside the radio and is the only program that talks to the radio, the amplifier and the tuner. rdCat, rdLog and other rdSuite clients reach it privately over Tailscale, wherever you are.
+
+![rdAgent station monitor](screenshots/rdAgent/station-monitor.png)
+
+- **One owner for the station:** rdAgent holds the FLEX TCP connection and the KPA500 and KAT500 serial ports. Clients send commands to rdAgent and never talk to the hardware directly.
+- **Safety first:** before keying, rdAgent confirms receive, aligns the KPA500 and KAT500 with the band, checks the antenna route and drive, and verifies every readback. Any mismatch keeps the amplifier in standby. A remote PTT is released automatically after a time limit. On start-up and shutdown the radio is set to receive and the KPA500 to standby. Transmit stays locked until you commission the station.
+- **Band follow:** when you change band on the radio, the KPA500 band, the KAT500 antenna and the FLEX antenna follow. Drive levels come from a per-band table for amplifier, barefoot and digital operation.
+- **Several stations:** SmartSDR, Maestro, AetherSDR and WebRemoteSDR stations are listed with a default station, and a guard mode decides how rdAgent reacts when another station keys.
+- **Private remote access:** the agent listens only on the PC itself (bearer token required) and is published to your own devices with Tailscale Serve.
+- **Station monitor and tray:** live frequency, route, output, SWR, amplifier temperature and supply, alarms, Standby / Operate / Tune. The monitor can dock as a bar at the top of the screen.
+
+![rdAgent docked as a bar](screenshots/rdAgent/docked-bar.png)
+
+| Settings: radio and GUI station | Settings: antennas and drive per band |
+|---|---|
+| ![Radio settings](screenshots/rdAgent/settings-radio.png) | ![Band settings](screenshots/rdAgent/settings-bands.png) |
+| **Settings: local API and token** | **Every keying action is confirmed** |
+| ![Connection settings](screenshots/rdAgent/settings-connection.png) | ![Operate confirmation](screenshots/rdAgent/operate-confirm.png) |
+
+Download `rdAgent-<version>-windows-x64-setup.exe` from the [rdAgent release](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.10.0) and run it. No administrator rights, Python or .NET are needed. Then open **rdAgent** from the Start menu, choose **Agent → Settings…** and enter the FLEX address, your GUI station, the KPA500 and KAT500 ports and the antennas and drive per band. The installer replaces an earlier source-based rdAgent or OM0RX-xAgent and keeps its configuration.
+
 ## Registration
 
 The programs are free. Each runs without limits for **seven days**. After that it asks for a free registration with your callsign, so the author knows how many people use it.
@@ -36,4 +59,4 @@ The programs are free. Each runs without limits for **seven days**. After that i
 
 E-mail [oliver@om0rx.com](mailto:oliver@om0rx.com). Website: [rdsuite.om0rx.com](https://rdsuite.om0rx.com).
 
-rdSkimmer is part of rdSuite, ham radio software developed by Oliver OM0RX.
+These programs are part of rdSuite, ham radio software developed by Oliver OM0RX.
