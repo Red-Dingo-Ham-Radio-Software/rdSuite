@@ -1,4 +1,18 @@
-# rdSuite: Red Dingo Ham Radio Software
+<p align="center">
+  <a href="https://rdsuite.om0rx.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/rdsuite-logo-dark-theme.png">
+      <img src="assets/rdsuite-logo-light-theme.png" alt="rdSuite: Red Dingo Ham Radio Software" width="560">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <b>Ham radio software by Oliver, OM0RX</b><br>
+  <a href="https://rdsuite.om0rx.com">Website</a> ·
+  <a href="https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases">Downloads</a> ·
+  <a href="https://rdsuite.om0rx.com/register">Free registration</a>
+</p>
 
 Ham radio software developed by Oliver Bross, OM0RX. Downloads are on the [Releases](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases) page; this repository holds no source code.
 
