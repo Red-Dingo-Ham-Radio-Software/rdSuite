@@ -24,7 +24,7 @@ Ham radio software developed by Oliver Bross, OM0RX. Downloads are on the [Relea
 | **rdCat** | CAT and rigctld bridge for FlexRadio and SmartLink | | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdCat-2.0.0) | |
 | **rdBridge** | Two-way sync between RUMlog and Wavelog | | [2.0.1](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdBridge-2.0.1) | |
 | **rdAgent** | Remote station agent for transceiver, amplifier and tuner | [3.10.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.10.0) | | |
-| **rdNexus** | All-mode operations centre (free, GPL, [source](https://github.com/Red-Dingo-Ham-Radio-Software/om0rx-rdNexus)) | soon | soon | soon |
+| **rdNexus** | All-mode operations centre (free, GPL, [source](https://github.com/Red-Dingo-Ham-Radio-Software/om0rx-rdNexus)) | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.0) | soon | soon |
 
 ## rdSkimmer (Windows)
 
@@ -60,6 +60,20 @@ Download `rdSkimmer-<version>-setup.exe` from the [latest release](https://githu
 | ![Connection settings](screenshots/rdAgent/settings-connection.png) | ![Operate confirmation](screenshots/rdAgent/operate-confirm.png) |
 
 Download `rdAgent-<version>-windows-x64-setup.exe` from the [rdAgent release](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.10.0) and run it. No administrator rights, Python or .NET are needed. Then open **rdAgent** from the Start menu, choose **Agent → Settings…** and enter the FLEX address, your GUI station, the KPA500 and KAT500 ports and the antennas and drive per band. The installer replaces an earlier source-based rdAgent or OM0RX-xAgent and keeps its configuration.
+
+## rdNexus (Windows)
+
+**rdNexus by OM0RX** (formerly OM0RX-xNexus) is an all-mode amateur radio operations centre in one window: digital, CW and phone cockpits that share one radio, one CAT layer and one logbook.
+
+- **FT8 and FT4 with WSJT-X behaviour:** the same QSO sequencer, split handling, Hound mode, Tx1–Tx6 panel and the full WSJT-X UDP protocol, so JTAlert, GridTracker and loggers see it as WSJT-X. Q65, FST4, FST4W, MSK144, JT65 and WSPR transmit as well as receive.
+- **More modes:** RTTY, SSTV, APRS with a live map and iGate, CW keying with an AI decoder, and an SSB cockpit with a panadapter.
+- **Chasing and operating:** propagation map, a "work this now" board, POTA/SOTA hunting, Field Day mode, and satellites with rotor tracking.
+- **Logbook:** DXCC-first, with LoTW, QRZ, Club Log and eQSL, and awards computed offline. The Call Roster and Band Activity add CS and DS columns (call and DXCC status) in rdLog's codes and colours.
+- **Works beside rdLog:** contacts logged in rdNexus go to rdLog over the WSJT-X UDP API, and new rdLog contacts are fed back to rdNexus.
+
+rdNexus is based on [Nexus by KD9TAW](https://github.com/kd9taw/Nexus) and, like Nexus, is free software under the GNU GPL version 3. Its complete source code is public in [om0rx-rdNexus](https://github.com/Red-Dingo-Ham-Radio-Software/om0rx-rdNexus); it needs no registration.
+
+Download `rdNexus_<version>_x64-setup.exe` from the [rdNexus release](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.0) and run it. No administrator rights are needed; WebView2 and Hamlib come with the installer. Close OM0RX-xNexus first. rdNexus installs in its own folder and opens your existing OM0RX-xNexus profiles and settings; afterwards remove OM0RX-xNexus in Settings → Apps (its uninstaller keeps your profiles).
 
 ## Registration
 
