@@ -19,12 +19,12 @@ Ham radio software developed by Oliver Bross, OM0RX. Downloads are on the [Relea
 | Program | What it does | Windows | macOS | Linux |
 |---|---|---|---|---|
 | **rdSkimmer** | CW skimmer for FlexRadio, TCI radios and receive-only SDRs | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.0.0) | | |
-| **rdLog** | Logbook: logging, DX cluster, awards, contests, station control | [3.0.2](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.2) | [3.0.2](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.2) | soon |
-| **rdCluster** | DX cluster client with logbook status for every spot | soon | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdCluster-2.0.0) | |
+| **rdLog** | Logbook: logging, DX cluster, awards, contests, station control | [3.0.2](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.2) | [3.0.2](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.2) | [3.0.2](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.2) |
+| **rdCluster** | DX cluster client with logbook status for every spot | | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdCluster-2.0.0) | |
 | **rdCat** | CAT and rigctld bridge for FlexRadio and SmartLink | | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdCat-2.0.0) | |
 | **rdBridge** | Two-way sync between RUMlog and Wavelog | | [2.0.1](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdBridge-2.0.1) | |
 | **rdAgent** | Remote station agent for transceiver, amplifier and tuner | [3.10.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.10.0) | | |
-| **rdNexus** | All-mode operations centre (free, GPL, [source](https://github.com/Red-Dingo-Ham-Radio-Software/om0rx-rdNexus)) | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.0) | soon | soon |
+| **rdNexus** | All-mode operations centre (free, GPL, [source](https://github.com/Red-Dingo-Ham-Radio-Software/om0rx-rdNexus)) | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.0) | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.0) | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.0) |
 
 ## rdSkimmer (Windows)
 
@@ -61,7 +61,7 @@ Download `rdSkimmer-<version>-setup.exe` from the [latest release](https://githu
 
 Download `rdAgent-<version>-windows-x64-setup.exe` from the [rdAgent release](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.10.0) and run it. No administrator rights, Python or .NET are needed. Then open **rdAgent** from the Start menu, choose **Agent → Settings…** and enter the FLEX address, your GUI station, the KPA500 and KAT500 ports and the antennas and drive per band. The installer replaces an earlier source-based rdAgent or OM0RX-xAgent and keeps its configuration.
 
-## rdNexus (Windows)
+## rdNexus (Windows, macOS, Linux)
 
 **rdNexus by OM0RX** (formerly OM0RX-xNexus) is an all-mode amateur radio operations centre in one window: digital, CW and phone cockpits that share one radio, one CAT layer and one logbook.
 
@@ -74,6 +74,8 @@ Download `rdAgent-<version>-windows-x64-setup.exe` from the [rdAgent release](ht
 rdNexus is based on [Nexus by KD9TAW](https://github.com/kd9taw/Nexus) and, like Nexus, is free software under the GNU GPL version 3. Its complete source code is public in [om0rx-rdNexus](https://github.com/Red-Dingo-Ham-Radio-Software/om0rx-rdNexus); it needs no registration.
 
 Download `rdNexus_<version>_x64-setup.exe` from the [rdNexus release](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.0) and run it. No administrator rights are needed; WebView2 and Hamlib come with the installer. Close OM0RX-xNexus first. rdNexus installs in its own folder and opens your existing OM0RX-xNexus profiles and settings; afterwards remove OM0RX-xNexus in Settings → Apps (its uninstaller keeps your profiles).
+
+On macOS (Apple Silicon, macOS 12 or later) open `rdNexus_<version>_aarch64.dmg` and drag rdNexus to Applications; it is signed and notarized. On Linux (x86-64, Ubuntu 24.04 or compatible) install `rdNexus_<version>_amd64.deb` with `sudo apt install ./rdNexus_<version>_amd64.deb`, or make the `.AppImage` executable and run it. Hamlib is included on every platform.
 
 ## Registration
 
