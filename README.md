@@ -23,7 +23,7 @@ Ham radio software developed by Oliver Bross, OM0RX. Downloads are on the [Relea
 | **rdCluster** | DX cluster client with logbook status for every spot | | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdCluster-2.0.0) | |
 | **rdCat** | CAT and rigctld bridge for FlexRadio and SmartLink | | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdCat-2.0.0) | |
 | **rdBridge** | Two-way sync between RUMlog and Wavelog | | [2.0.1](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdBridge-2.0.1) | |
-| **rdAgent** | Remote station agent for transceiver, amplifier and tuner | [3.10.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.10.0) | | |
+| **rdAgent** | Remote station agent for transceiver, amplifier and tuner | [3.11.12](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.11.12) | | |
 | **rdNexus** | All-mode operations centre (free, GPL, [source](https://github.com/Red-Dingo-Ham-Radio-Software/om0rx-rdNexus)) | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.0) | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.0) | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.0) |
 
 ## rdSkimmer (Windows)
@@ -49,9 +49,16 @@ Download `rdSkimmer-<version>-setup.exe` from the [latest release](https://githu
 - **Band follow:** when you change band on the radio, the KPA500 band, the KAT500 antenna and the FLEX antenna follow. Drive levels come from a per-band table for amplifier, barefoot and digital operation.
 - **Several stations:** SmartSDR, Maestro, AetherSDR and WebRemoteSDR stations are listed with a default station, and a guard mode decides how rdAgent reacts when another station keys.
 - **Private remote access:** the agent listens only on the PC itself (bearer token required) and is published to your own devices with Tailscale Serve.
-- **Station monitor and tray:** live frequency, route, output, SWR, amplifier temperature and supply, alarms, Standby / Operate / Tune. The monitor can dock as a bar at the top of the screen.
+- **KPA500 and KAT500 in SmartSDR and Maestro:** rdAgent can register the KPA500 and KAT500 with the radio as a Power Genius XL amplifier and Tuner Genius XL tuner, so SmartSDR, Maestro (locally or over SmartLink), SmartSDR for iOS and AetherSDR show their amplifier and tuner panels with power, SWR, temperature and the tuner relays. OPERATE, STANDBY and TUNE in those panels run through the same safety checks. One click (**Panels on / off**) turns it on or off.
+- **Fast:** OPERATE takes about one second and TUNE starts its carrier in about 1.5 s (both were about 5–6 s before 3.11), with every check still made.
+- **Elecraft-correct tuning:** a tune the KAT500 starts on its own (AUTO mode) is left to finish, as Elecraft describes, instead of being cancelled into bypass.
+- **Station monitor and tray:** live frequency, route, output, SWR, amplifier temperature and supply, alarms, Standby / Operate / Tune / Align now. The monitor can dock as a bar at the top of the screen.
 
 ![rdAgent docked as a bar](screenshots/rdAgent/docked-bar.png)
+
+| KPA500 and KAT500 as Power Genius XL / Tuner Genius XL in SmartSDR | |
+|---|---|
+| ![SmartSDR amplifier and tuner panels](screenshots/rdAgent/smartsdr-genius-panels.png) | ![SmartSDR AMP and TUN indicators](screenshots/rdAgent/smartsdr-amp-tun-status.png) |
 
 | Settings: radio and GUI station | Settings: antennas and drive per band |
 |---|---|
@@ -59,7 +66,7 @@ Download `rdSkimmer-<version>-setup.exe` from the [latest release](https://githu
 | **Settings: local API and token** | **Every keying action is confirmed** |
 | ![Connection settings](screenshots/rdAgent/settings-connection.png) | ![Operate confirmation](screenshots/rdAgent/operate-confirm.png) |
 
-Download `rdAgent-<version>-windows-x64-setup.exe` from the [rdAgent release](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.10.0) and run it. No administrator rights, Python or .NET are needed. Then open **rdAgent** from the Start menu, choose **Agent → Settings…** and enter the FLEX address, your GUI station, the KPA500 and KAT500 ports and the antennas and drive per band. The installer replaces an earlier source-based rdAgent or OM0RX-xAgent and keeps its configuration.
+Download `rdAgent-<version>-windows-x64-setup.exe` from the [rdAgent release](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.11.12) and run it. No administrator rights, Python or .NET are needed. Then open **rdAgent** from the Start menu, choose **Agent → Settings…** and enter the FLEX address, your GUI station, the KPA500 and KAT500 ports and the antennas and drive per band. The installer replaces an earlier source-based rdAgent or OM0RX-xAgent and keeps its configuration.
 
 ## rdNexus (Windows, macOS, Linux)
 
