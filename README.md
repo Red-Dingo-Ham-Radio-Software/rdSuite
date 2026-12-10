@@ -18,7 +18,7 @@ Ham radio software developed by Oliver Bross, OM0RX. Downloads are on the [Relea
 
 | Program | What it does | Windows | macOS | Linux |
 |---|---|---|---|---|
-| **rdSkimmer** | CW skimmer for FlexRadio, TCI radios and receive-only SDRs | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.0.0) | | |
+| **rdSkimmer** | CW skimmer for FlexRadio, TCI radios, receive-only SDRs and Icom, Yaesu, Kenwood and Elecraft radios on USB | [2.1.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.1.0) | | |
 | **rdLog** | Logbook: logging, DX cluster, awards, contests, station control | [3.0.2](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.2) | [3.0.2](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.2) | [3.0.2](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.2) |
 | **rdCluster** | DX cluster client with logbook status for every spot | | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdCluster-2.0.0) | |
 | **rdCat** | CAT and rigctld bridge for FlexRadio and SmartLink | | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdCat-2.0.0) | |
@@ -30,10 +30,16 @@ Ham radio software developed by Oliver Bross, OM0RX. Downloads are on the [Relea
 
 **rdSkimmer by OM0RX** is a CW skimmer. It takes the wideband IQ of your radio, finds every CW signal in the panadapter, decodes each one with a neural decoder, and works out who is calling CQ. Everything shows on a band map, a signal list and a spot list.
 
-- **Radios:** FlexRadio (SmartSDR / Maestro, DAX IQ), TCI radios (SunSDR / ExpertSDR, ANAN / Thetis, AetherSDR), and receive-only SDRs: RTL-SDR, Airspy HF+, Hermes-Lite 2, MSi2500 boards and SDRplay RSPs. USB drivers come with the installer.
+- **Radios:**
+  - FlexRadio (SmartSDR / Maestro, DAX IQ).
+  - TCI radios (SunSDR / ExpertSDR, ANAN / Thetis, AetherSDR).
+  - Receive-only SDRs: RTL-SDR, Airspy HF+, Hermes-Lite 2, MSi2500 boards and SDRplay RSPs. USB drivers come with the installer.
+  - Icom (IC-7300, IC-7610, IC-7760 and more), Yaesu (FTDX10, FTDX101, FT-710, FT-991A and more), Kenwood and Elecraft radios over one USB cable: CAT and the radio's sound card.
 - **Spots** go to a local telnet cluster for your logger (N1MM+, xLog and others), optionally to a DX cluster, and optionally onto the radio's own panadapter. Spots are placed on the carrier and checked against the Reverse Beacon Network.
 - **Your log:** with xLog, new-one, new-band and confirmation status show next to each call. The QRZ.com details of the selected station are shown as well.
 - **Listen** with two receivers (RX1 / RX2): CW, SSB, AM and FM, with filters, noise blanker and left/centre/right audio.
+- **Operating panel:** log contacts and send CW through the radio's own keyer. It has 16 messages, Enter Sends Message and Split for pile-ups. Contacts go to rdSkimmer's own ADIF log and over WSJT-X UDP to rdLog and other loggers.
+- **Single-signal scope** with a classic decoder and AFC, DX alerts for a watch list, and Kenwood CAT so an amplifier can follow the band.
 - **N1MM+ spectrum**, IQ recording and playback of recordings.
 
 Download `rdSkimmer-<version>-setup.exe` from the [latest release](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/latest) and run it. No administrator rights are needed. It replaces an earlier OM0RX-xSkimmer and keeps its settings.
