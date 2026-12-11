@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-11T12:56:08Z",
+  "updated": "2026-12-11T13:12:59Z",
   "site": "https://rdsuite.om0rx.com",
   "apps": [
     {
@@ -737,6 +737,63 @@
               "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdBridge-2.0.0/rdBridge-2.0.0-macOS-arm64.zip",
               "sha256": "c1176ccb1313f2543332a484c7c8b34055d994a7fdaf4efc805aebfc2f82fb91",
               "size": 2709210
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rdsuite-manager",
+      "name": "rdSuite-Manager",
+      "summary": "Shows which rdSuite programs are installed and current, and downloads updates checked against SHA256SUMS. Free, no registration.",
+      "role": "manager",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "page": "https://rdsuite.om0rx.com/rdsuite-manager",
+      "installer_format": "nsis",
+      "source_repository": "Red-Dingo-Ham-Radio-Software/rdSuite-Manager",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "tag": "rdSuite-Manager-1.0.0",
+          "date": "2026-12-11T13:12:59Z",
+          "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSuite-Manager-1.0.0",
+          "source_commits": {
+            "macos": "6d9c81c0b2a71029a2f6a41174a976710d605cc5",
+            "linux": "2842ea4bda407e9bf0af5685c3c19483c64cf340"
+          },
+          "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSuite-Manager-1.0.0/SHA256SUMS",
+          "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSuite-Manager-1.0.0/PROVENANCE.json",
+          "downloads": [
+            {
+              "platform": "macos",
+              "arch": "arm64",
+              "format": "dmg",
+              "file": "rdSuite-Manager-1.0.0-macOS-arm64.dmg",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSuite-Manager-1.0.0/rdSuite-Manager-1.0.0-macOS-arm64.dmg",
+              "sha256": "07ff551fd5cc40a6538b68c7ab102b7fed4bd6ea61d81c536d7737865fcd756d",
+              "size": 5001110
+            },
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "format": "appimage",
+              "file": "rdSuite-Manager-1.0.0-x86_64.AppImage",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSuite-Manager-1.0.0/rdSuite-Manager-1.0.0-x86_64.AppImage",
+              "sha256": "4b694c7c031d0c4e50f562fd66479f5de447997485fcc83a5df67cd435ea5281",
+              "size": 84195832
+            },
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "format": "deb",
+              "file": "rdSuite-Manager-1.0.0-linux-amd64.deb",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSuite-Manager-1.0.0/rdSuite-Manager-1.0.0-linux-amd64.deb",
+              "sha256": "4ecca3763d6fc472217e22cbd81a3b40fa9bb12dc86137b3b7a149ecc784283a",
+              "size": 6279878
             }
           ]
         }
