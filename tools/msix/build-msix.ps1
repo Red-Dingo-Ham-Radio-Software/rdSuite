@@ -6,7 +6,7 @@
   Payload is the folder the program runs from (the same files its installer installs).
   Needs makeappx.exe from the Windows SDK. It never starts the program.
 .EXAMPLE
-  .\build-msix.ps1 -App rdlog -Version 3.0.3 -Payload C:\build\rdlog-payload -Icon C:\build\icon.png -Out ..\..\staging\rdLog-3.0.3
+  .\build-msix.ps1 -App rdlog -Version 3.0.4 -Payload C:\build\rdlog-payload -Icon C:\build\icon.png -Out C:\Store\rdLog-3.0.4
 #>
 param(
   [Parameter(Mandatory)][ValidateSet('rdlog','rdskimmer','rdnexus')][string]$App,

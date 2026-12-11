@@ -20,7 +20,7 @@ rdAgent, rdCat, rdCluster and rdBridge are not in the Store.
 On the Windows build PC, after the normal installer build, with the Windows SDK installed:
 
 ```powershell
-tools\msix\build-msix.ps1 -App rdlog -Version 3.0.3 -Payload <folder the program runs from> -Icon <square PNG, 512 px or more> -Out <folder outside staging\<tag>>
+tools\msix\build-msix.ps1 -App rdlog -Version 3.0.4 -Payload <folder the program runs from> -Icon <square PNG, 512 px or more> -Out <folder outside staging\<tag>>
 ```
 
 The payload is the same set of files the installer puts into Program Files (the exe, the worker,
@@ -28,7 +28,7 @@ the contest engine and its definitions, DLLs). Keep the `.msix` out of the GitHu
 an unsigned package cannot be installed outside the Store, so it would only confuse people.
 Upload it in Partner Center as a new submission for that program.
 
-Package versions are four numbers with a last 0 (`3.0.3` becomes `3.0.3.0`); each submission needs a
+Package versions are four numbers with a last 0 (`3.0.4` becomes `3.0.4.0`); each submission needs a
 higher version than the last.
 
 ## What the programs must do in the Store build
