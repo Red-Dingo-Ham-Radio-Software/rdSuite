@@ -1,30 +1,36 @@
 {
-  "_comment": "Store identity per program. identity and publisher come from Partner Center (Product identity page) once the name is reserved; until then they are null and build-msix.ps1 refuses to pack.",
-  "publisherDisplayName": "Oliver Bross OM0RX",
+  "_comment": "Store identity per program, from Partner Center (Product identity page). The names must be submitted within three months of reservation (reserved 2026-12-11) or the reservation lapses.",
+  "publisherDisplayName": "Red Dingo",
   "apps": {
     "rdlog": {
       "displayName": "rdLog",
       "description": "Contest and everyday logging for radio amateurs",
       "executable": "xlog-prototype.exe",
       "protocol": "rdlog",
-      "identity": null,
-      "publisher": null
+      "identity": "RedDingo.rdLog",
+      "publisher": "CN=9C2E6426-876D-49E5-8C22-234A88B126EB",
+      "storeId": "9NR3J3FNBCPG",
+      "storeUrl": "https://apps.microsoft.com/detail/9NR3J3FNBCPG"
     },
     "rdskimmer": {
       "displayName": "rdSkimmer",
       "description": "CW skimmer for radio amateurs",
       "executable": "rdSkimmer.exe",
       "protocol": "rdskimmer",
-      "identity": null,
-      "publisher": null
+      "identity": "RedDingo.rdSkimmer",
+      "publisher": "CN=9C2E6426-876D-49E5-8C22-234A88B126EB",
+      "storeId": "9PJD1BWT9ZHM",
+      "storeUrl": "https://apps.microsoft.com/detail/9PJD1BWT9ZHM"
     },
     "rdnexus": {
       "displayName": "rdNexus",
       "description": "Station hub for radio amateurs",
       "executable": "rdNexus.exe",
       "protocol": null,
-      "identity": null,
-      "publisher": null
+      "identity": "RedDingo.rdNexus",
+      "publisher": "CN=9C2E6426-876D-49E5-8C22-234A88B126EB",
+      "storeId": "9P7F1R8295WM",
+      "storeUrl": "https://apps.microsoft.com/detail/9P7F1R8295WM"
     }
   }
 }

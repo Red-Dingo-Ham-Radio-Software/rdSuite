@@ -10,8 +10,7 @@ rdAgent, rdCat, rdCluster and rdBridge are not in the Store.
 
 1. Open a free individual developer account in Partner Center (identity check by Microsoft).
 2. Reserve the names rdLog, rdSkimmer and rdNexus (Apps and games → New product → MSIX or PWA app).
-3. For each one, open Product identity and copy `Package/Identity/Name` and
-   `Package/Identity/Publisher` (`CN=…`) into `tools/msix/apps.json`. Commit that.
+3. Done on 2026-12-11: rdLog, rdSkimmer and rdNexus are reserved (publisher "Red Dingo") and their identities are in `tools/msix/apps.json`. Each must be submitted by 2027-03-11 or the name reservation lapses.
 4. When submitting, declare the restricted capabilities `runFullTrust` (a normal desktop program)
    and `unvirtualizedResources`. Reason to give for the second one: the program keeps its logbook and
    settings in the user's real AppData folder, shared with the installer version of the same program.
