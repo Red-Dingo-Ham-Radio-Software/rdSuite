@@ -238,6 +238,96 @@
       "registration": true,
       "releases": [
         {
+          "version": "2.1.1",
+          "tag": "rdSkimmer-2.1.1",
+          "date": "2026-12-11T12:56:08Z",
+          "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.1.1",
+          "source_commit": "c25fd4c66aeb7def2a970341fa8c4bc2df0bfdba",
+          "source_commits": {
+            "macos": "c25fd4c66aeb7def2a970341fa8c4bc2df0bfdba",
+            "linux": "c25fd4c66aeb7def2a970341fa8c4bc2df0bfdba"
+          },
+          "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.1.1/SHA256SUMS",
+          "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.1.1/PROVENANCE.json",
+          "downloads": [
+            {
+              "platform": "macos",
+              "arch": "arm64",
+              "format": "dmg",
+              "file": "rdSkimmer-2.1.1-macOS-arm64.dmg",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.1.1/rdSkimmer-2.1.1-macOS-arm64.dmg",
+              "sha256": "257b1b25a4eeab777698af6f2680c05392bb3e4ba086d7dc2709bb02c09ed8cd",
+              "size": 74137694
+            },
+            {
+              "platform": "macos",
+              "arch": "arm64",
+              "format": "tar.gz",
+              "variant": "cli",
+              "file": "rdskimmer-cli-2.1.1-macOS-arm64.tar.gz",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.1.1/rdskimmer-cli-2.1.1-macOS-arm64.tar.gz",
+              "sha256": "a3be0f1cc0f8b3b0695be92647706bbc0432b9c98546681814e7437d7fab0d0f",
+              "size": 49449829
+            },
+            {
+              "platform": "linux",
+              "arch": "arm64",
+              "format": "appimage",
+              "file": "rdSkimmer-2.1.1-aarch64.AppImage",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.1.1/rdSkimmer-2.1.1-aarch64.AppImage",
+              "sha256": "ec2488cdeb72b9fae57eab12476e81eaf87674414aea39d31c0fc0aa8c0f4459",
+              "size": 43985416
+            },
+            {
+              "platform": "linux",
+              "arch": "arm64",
+              "format": "tar.gz",
+              "file": "rdSkimmer-2.1.1-linux-arm64.tar.gz",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.1.1/rdSkimmer-2.1.1-linux-arm64.tar.gz",
+              "sha256": "157f720789c3239963e8236615393606d384d428054c72dcaee5435fb1632bc4",
+              "size": 47416816
+            },
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "format": "appimage",
+              "file": "rdSkimmer-2.1.1-x86_64.AppImage",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.1.1/rdSkimmer-2.1.1-x86_64.AppImage",
+              "sha256": "1b8d3893d2a05e02c4dcaa9e42a3c709ae1ade92c83de0fafa3c42065120504c",
+              "size": 46864888
+            },
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "format": "tar.gz",
+              "file": "rdSkimmer-2.1.1-linux-x64.tar.gz",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.1.1/rdSkimmer-2.1.1-linux-x64.tar.gz",
+              "sha256": "64587b86d675003db448f8e51d3e780172b2ae3799af5218825c92599eae1189",
+              "size": 50351594
+            },
+            {
+              "platform": "linux",
+              "arch": "arm64",
+              "format": "tar.gz",
+              "variant": "cli",
+              "file": "rdskimmer-cli-2.1.1-linux-arm64.tar.gz",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.1.1/rdskimmer-cli-2.1.1-linux-arm64.tar.gz",
+              "sha256": "78a88aa6b9f9440c988585bda44bd2af5053f0be8b6b2afca8a296ce7ea260cd",
+              "size": 37453920
+            },
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "format": "tar.gz",
+              "variant": "cli",
+              "file": "rdskimmer-cli-2.1.1-linux-x64.tar.gz",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.1.1/rdskimmer-cli-2.1.1-linux-x64.tar.gz",
+              "sha256": "235a5981a182c0abfe2e042e0a6358b08fabc1ebb1339305deea93e325c30f65",
+              "size": 39726793
+            }
+          ]
+        },
+        {
           "version": "2.1.0",
           "tag": "rdSkimmer-2.1.0",
           "date": "2026-12-10T11:09:09Z",
