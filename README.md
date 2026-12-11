@@ -16,15 +16,36 @@
 
 Ham radio software developed by Oliver Bross, OM0RX. Downloads are on the [Releases](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases) page; this repository holds no source code.
 
+**Serious contest logging on your Mac or Linux PC:** rdLog runs N1MM-style contesting with Cabrillo export on Windows, macOS and Linux, with Wavelog sync and a local-first logbook.
+
+### Which programs do I need?
+
+| If you want to… | Install |
+|---|---|
+| Keep your log, chase DX and run contests | **rdLog**: the centre of the suite; it works fine on its own |
+| Work FT8, FT4 and other digital modes | add **rdNexus**: every QSO lands in your rdLog log |
+| See every CW signal on the band, decoded | add **rdSkimmer**: its spots and decoded text show up in rdLog |
+| Operate your own FLEX-8400 station remotely | add **rdAgent** on the Windows PC beside the radio |
+| Keep using RUMlogNG on the Mac | **rdCat**, **rdCluster** and **rdBridge**, the Mac companions below |
+
 | Program | What it does | Windows | macOS | Linux |
 |---|---|---|---|---|
-| **rdSkimmer** | CW skimmer for FlexRadio, TCI radios, receive-only SDRs and Icom, Yaesu, Kenwood and Elecraft radios on USB | [2.1.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.1.0) | [2.1.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.1.0) | [2.1.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.1.0) |
-| **rdLog** | Logbook: logging, DX cluster, awards, contests, station control | [3.0.2](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.2) | [3.0.2](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.2) | [3.0.2](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.2) |
-| **rdCluster** | DX cluster client with logbook status for every spot | | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdCluster-2.0.0) | |
-| **rdCat** | CAT and rigctld bridge for FlexRadio and SmartLink | | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdCat-2.0.0) | |
-| **rdBridge** | Two-way sync between RUMlog and Wavelog | | [2.0.1](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdBridge-2.0.1) | |
-| **rdAgent** | Remote station agent for transceiver, amplifier and tuner | [3.11.13](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.11.13) | | |
+| **rdLog** | Logbook: contesting with Cabrillo, DX cluster, awards, Wavelog sync, station control | [3.0.2](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.2) | [3.0.2](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.2) | [3.0.2](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.2) |
 | **rdNexus** | All-mode operations centre (free, GPL, [source](https://github.com/Red-Dingo-Ham-Radio-Software/om0rx-rdNexus)) | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.0) | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.0) | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.0) |
+| **rdSkimmer** | Neural CW skimmer for FlexRadio, TCI radios, receive-only SDRs and radios on USB | [2.1.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.1.0) | [2.1.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.1.0) | [2.1.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.1.0) |
+| **rdAgent** | Remote station agent built for a FLEX-8400 with an Elecraft KPA500 and KAT500 | [3.11.13](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.11.13) | | |
+
+**Mac companions for RUMlog users.** rdCat, rdCluster and rdBridge grew up around RUMlogNG on the Mac. They stay available and receive fixes; new features go into rdLog.
+
+| Program | What it does | macOS |
+|---|---|---|
+| **rdCat** | CAT and rigctld bridge for FlexRadio and SmartLink | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdCat-2.0.0) |
+| **rdCluster** | DX cluster client with logbook status for every spot | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdCluster-2.0.0) |
+| **rdBridge** | Two-way sync between RUMlog and Wavelog | [2.0.1](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdBridge-2.0.1) |
+
+### Verifying a download
+
+Every release carries `SHA256SUMS` and `PROVENANCE.json` (the source commit of each build). Check a file with `sha256sum -c SHA256SUMS --ignore-missing` (Linux), `shasum -a 256 -c SHA256SUMS --ignore-missing` (macOS) or `certutil -hashfile <file> SHA256` (Windows). All releases are also listed in [suite.json](suite.json), served at https://rdsuite.om0rx.com/suite.json. Releasing: [docs/RELEASING.md](docs/RELEASING.md).
 
 ## rdSkimmer (Windows, macOS, Linux)
 
@@ -35,8 +56,8 @@ Ham radio software developed by Oliver Bross, OM0RX. Downloads are on the [Relea
   - TCI radios (SunSDR / ExpertSDR, ANAN / Thetis, AetherSDR).
   - Receive-only SDRs: RTL-SDR, Airspy HF+, Hermes-Lite 2, MSi2500 boards and SDRplay RSPs. USB drivers come with the installer.
   - Icom (IC-7300, IC-7610, IC-7760 and more), Yaesu (FTDX10, FTDX101, FT-710, FT-991A and more), Kenwood and Elecraft radios over one USB cable: CAT and the radio's sound card.
-- **Spots** go to a local telnet cluster for your logger (N1MM+, xLog and others), optionally to a DX cluster, and optionally onto the radio's own panadapter. Spots are placed on the carrier and checked against the Reverse Beacon Network.
-- **Your log:** with xLog, new-one, new-band and confirmation status show next to each call. The QRZ.com details of the selected station are shown as well.
+- **Spots** go to a local telnet cluster for your logger (N1MM+, rdLog and others), optionally to a DX cluster, and optionally onto the radio's own panadapter. Spots are placed on the carrier and checked against the Reverse Beacon Network.
+- **Your log:** with rdLog, new-one, new-band and confirmation status show next to each call. The QRZ.com details of the selected station are shown as well.
 - **Listen** with two receivers (RX1 / RX2): CW, SSB, AM and FM, with filters, noise blanker and left/centre/right audio.
 - **Operating panel:** log contacts and send CW through the radio's own keyer. It has 16 messages, Enter Sends Message and Split for pile-ups. Contacts go to rdSkimmer's own ADIF log and over WSJT-X UDP to rdLog and other loggers.
 - **Single-signal scope** with a classic decoder and AFC, DX alerts for a watch list, and Kenwood CAT so an amplifier can follow the band.
@@ -97,8 +118,10 @@ On macOS (Apple Silicon, macOS 12 or later) open `rdNexus_<version>_aarch64.dmg`
 The programs are free. Each runs without limits for **seven days**. After that it asks for a free registration with your callsign, so the author knows how many people use it.
 
 1. In the program choose **Help → Registration** (or use [rdsuite.om0rx.com/register](https://rdsuite.om0rx.com/register)) and enter your callsign, name and e-mail.
-2. When your callsign and name match QRZ.com, the code comes by e-mail within minutes. Otherwise it is checked by hand, usually within a day or two.
-3. Paste the code (it starts with `RD1-`) into the program once. It does not expire.
+2. When your callsign is on QRZ.com and your name or e-mail matches, the code comes by e-mail within minutes. Anything unusual is checked by hand, usually within a day; the page and an e-mail tell you which, and there is no need to ask twice.
+3. Open the link in the e-mail to fill in the code, or paste the code (it starts with `RD1-`) into the program once. It does not expire.
+
+No ads, no third-party trackers, no cookies on the public pages; the programs send an anonymous install count. Details: [privacy notice](https://rdsuite.om0rx.com/privacy).
 
 ## Support
 

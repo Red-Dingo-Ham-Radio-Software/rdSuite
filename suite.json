@@ -1,0 +1,587 @@
+{
+  "schema": 1,
+  "updated": "2026-12-11T10:04:05Z",
+  "site": "https://rdsuite.om0rx.com",
+  "apps": [
+    {
+      "id": "rdlog",
+      "name": "rdLog",
+      "formerly": "OM0RX-xLog",
+      "summary": "Logbook for DXers and contesters: N1MM-style contesting with Cabrillo export, DX cluster, awards, Wavelog sync and station control.",
+      "role": "core",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "page": "https://rdsuite.om0rx.com/rdlog",
+      "source_repository": "Red-Dingo-Ham-Radio-Software/om0rx-rdLog",
+      "installer_format": "nsis",
+      "registration": true,
+      "releases": [
+        {
+          "version": "3.0.2",
+          "tag": "rdLog-3.0.2",
+          "date": "2026-12-04T23:54:37Z",
+          "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.2",
+          "source_commit": "1a58b6e778cdb33d7d1625028894653452f6bd17",
+          "source_commits": {
+            "windows": "1a58b6e778cdb33d7d1625028894653452f6bd17",
+            "macos": "1a58b6e778cdb33d7d1625028894653452f6bd17",
+            "linux": "1a58b6e778cdb33d7d1625028894653452f6bd17"
+          },
+          "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.2/SHA256SUMS",
+          "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.2/PROVENANCE.json",
+          "downloads": [
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "format": "nsis",
+              "variant": "all-users",
+              "file": "rdLog-3.0.2-windows-x86_64-all-users-setup.exe",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.2/rdLog-3.0.2-windows-x86_64-all-users-setup.exe",
+              "sha256": "adcabb900bf5e329ea01e88ffbd22dfbc5ed91aba85f802048332881889cbaff",
+              "size": 54150093
+            },
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "format": "nsis",
+              "variant": "current-user",
+              "file": "rdLog-3.0.2-windows-x86_64-current-user-setup.exe",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.2/rdLog-3.0.2-windows-x86_64-current-user-setup.exe",
+              "sha256": "132eb8a40816fc8cc485a9ec2ebdeb6cb3f732f19f8974420e40310af95fcfbf",
+              "size": 54154533
+            },
+            {
+              "platform": "macos",
+              "arch": "arm64",
+              "format": "dmg",
+              "file": "rdLog-3.0.2-macOS-arm64.dmg",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.2/rdLog-3.0.2-macOS-arm64.dmg",
+              "sha256": "e5d097c4075aab6cf01d3c8e59249f51a9e11b4ca0b92902ae95741fbf1dc127",
+              "size": 40324358
+            },
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "format": "deb",
+              "file": "rdLog-3.0.2-Linux-x64.deb",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.2/rdLog-3.0.2-Linux-x64.deb",
+              "sha256": "a119fa385659789c4dd2a88731e243de781ad0da07e9f1e196f1a6a96b900d5b",
+              "size": 67079546
+            },
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "format": "tar.gz",
+              "file": "rdLog-3.0.2-Linux-x64.tar.gz",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.2/rdLog-3.0.2-Linux-x64.tar.gz",
+              "sha256": "cdffd3044581545f2743c8c85486de211ae28ea10d6394707156bc223e23d605",
+              "size": 88723904
+            }
+          ]
+        },
+        {
+          "version": "3.0.1",
+          "tag": "rdLog-3.0.1",
+          "date": "2026-11-30T23:24:35Z",
+          "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.1",
+          "source_commit": "cd10381271925fd3c7ce48c43ed6d739438c43a9",
+          "source_commits": {
+            "windows": "cd10381271925fd3c7ce48c43ed6d739438c43a9",
+            "macos": "cd10381271925fd3c7ce48c43ed6d739438c43a9"
+          },
+          "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.1/SHA256SUMS",
+          "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.1/PROVENANCE.json",
+          "downloads": [
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "format": "nsis",
+              "variant": "all-users",
+              "file": "rdLog-3.0.1-windows-x86_64-all-users-setup.exe",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.1/rdLog-3.0.1-windows-x86_64-all-users-setup.exe",
+              "sha256": "a4c01bf451bc31d266fdaab1a46eb8c6719d9f3ed816fb6e7cfeaba2fbe6cf9a",
+              "size": 54139621
+            },
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "format": "nsis",
+              "variant": "current-user",
+              "file": "rdLog-3.0.1-windows-x86_64-current-user-setup.exe",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.1/rdLog-3.0.1-windows-x86_64-current-user-setup.exe",
+              "sha256": "3979e01526b1c3bf85fa587a5599738540e965028bd130e1f4b1a6327e4dfdcf",
+              "size": 54125112
+            },
+            {
+              "platform": "macos",
+              "arch": "arm64",
+              "format": "dmg",
+              "file": "rdLog-3.0.1-macOS-arm64.dmg",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.1/rdLog-3.0.1-macOS-arm64.dmg",
+              "sha256": "330f7dd3d05e03001c5424edd64e122d2d60aeaad696ef48e1093ccaae452dd8",
+              "size": 40321477
+            }
+          ]
+        },
+        {
+          "version": "3.0.0",
+          "tag": "rdLog-3.0.0",
+          "date": "2026-11-30T11:28:05Z",
+          "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.0",
+          "source_commit": "a6881a570f769bbf1de0b30ba2d7330fb1257a42",
+          "source_commits": {
+            "macos": "a6881a570f769bbf1de0b30ba2d7330fb1257a42"
+          },
+          "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.0/SHA256SUMS",
+          "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.0/PROVENANCE.json",
+          "downloads": [
+            {
+              "platform": "macos",
+              "arch": "arm64",
+              "format": "dmg",
+              "file": "rdLog-3.0.0-macOS-arm64.dmg",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.0/rdLog-3.0.0-macOS-arm64.dmg",
+              "sha256": "2dd8b8d94d1f7b873b3615ddcc6184686032fd3999117fb4938694eccd0d4f4d",
+              "size": 40318867
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rdnexus",
+      "name": "rdNexus",
+      "formerly": "OM0RX-xNexus",
+      "summary": "All-mode operations centre from FT8 to CW, SSB and APRS; free and open source (GPL-3.0), derived from Nexus by KD9TAW.",
+      "role": "core",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "page": "https://rdsuite.om0rx.com/rdnexus",
+      "source_repository": "Red-Dingo-Ham-Radio-Software/om0rx-rdNexus",
+      "installer_format": "nsis",
+      "registration": false,
+      "releases": [
+        {
+          "version": "2.0.0",
+          "tag": "rdNexus-2.0.0",
+          "date": "2026-12-05T14:26:22Z",
+          "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.0",
+          "source_commit": "84d9c1c1ce07ec8e9e9b42c0ae6e8cb86b6e1181",
+          "source_commits": {
+            "windows": "84d9c1c1ce07ec8e9e9b42c0ae6e8cb86b6e1181",
+            "macos": "84d9c1c1ce07ec8e9e9b42c0ae6e8cb86b6e1181",
+            "linux": "84d9c1c1ce07ec8e9e9b42c0ae6e8cb86b6e1181"
+          },
+          "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdNexus-2.0.0/SHA256SUMS",
+          "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdNexus-2.0.0/PROVENANCE.json",
+          "downloads": [
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "format": "nsis",
+              "file": "rdNexus_2.0.0_x64-setup.exe",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdNexus-2.0.0/rdNexus_2.0.0_x64-setup.exe",
+              "sha256": "55a15bd75b79a69960dd271e2ae2d30f0229b4504f53c4c8670ab321dcea8206",
+              "size": 357184757
+            },
+            {
+              "platform": "macos",
+              "arch": "arm64",
+              "format": "dmg",
+              "file": "rdNexus_2.0.0_aarch64.dmg",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdNexus-2.0.0/rdNexus_2.0.0_aarch64.dmg",
+              "sha256": "9be54c85cca2ee969e8d48db44570956c972c3503efa20bec8a1990987adf87f",
+              "size": 56400429
+            },
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "format": "appimage",
+              "file": "rdNexus_2.0.0_amd64.AppImage",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdNexus-2.0.0/rdNexus_2.0.0_amd64.AppImage",
+              "sha256": "e99e5d03d310a97fe7856a41b26f17e4533dac5e5e1a15ad5c995b6dcc87c616",
+              "size": 138312184
+            },
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "format": "deb",
+              "file": "rdNexus_2.0.0_amd64.deb",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdNexus-2.0.0/rdNexus_2.0.0_amd64.deb",
+              "sha256": "5ae05ee2625019b962aefe94c6bdefeafdd3b44fcd71a05ebaee9a207c898412",
+              "size": 62465218
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rdskimmer",
+      "name": "rdSkimmer",
+      "formerly": "OM0RX-xSkimmer",
+      "summary": "Neural CW skimmer for FlexRadio, TCI radios, receive-only SDRs and radios on USB.",
+      "role": "core",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "page": "https://rdsuite.om0rx.com/rdskimmer",
+      "source_repository": "Red-Dingo-Ham-Radio-Software/om0rx-rdSkimmer",
+      "installer_format": "inno",
+      "registration": true,
+      "releases": [
+        {
+          "version": "2.1.0",
+          "tag": "rdSkimmer-2.1.0",
+          "date": "2026-12-10T11:09:09Z",
+          "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.1.0",
+          "source_commits": {
+            "windows": "75498cd4ad16e5c696d87ecd813d8b2fe42bbf0d",
+            "macos": "e63a72b4cc0b15c012cda4ea0d4ae9917b2856b5",
+            "linux": "e63a72b4cc0b15c012cda4ea0d4ae9917b2856b5"
+          },
+          "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.1.0/SHA256SUMS",
+          "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.1.0/PROVENANCE.json",
+          "downloads": [
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "format": "inno",
+              "file": "rdSkimmer-2.1.0-setup.exe",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.1.0/rdSkimmer-2.1.0-setup.exe",
+              "sha256": "e20db4a32a3aa102864377b210f8d980c8b3c8636dcabb596e786b17d3cc2a05",
+              "size": 57393181
+            },
+            {
+              "platform": "macos",
+              "arch": "arm64",
+              "format": "dmg",
+              "file": "rdSkimmer-2.1.0-macOS-arm64.dmg",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.1.0/rdSkimmer-2.1.0-macOS-arm64.dmg",
+              "sha256": "3a202dc7986b5fe0de501738769c22022ba530ec036fd8a0cfbf829c1577e36f",
+              "size": 71126208
+            },
+            {
+              "platform": "macos",
+              "arch": "arm64",
+              "format": "tar.gz",
+              "variant": "cli",
+              "file": "rdskimmer-cli-2.1.0-macOS-arm64.tar.gz",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.1.0/rdskimmer-cli-2.1.0-macOS-arm64.tar.gz",
+              "sha256": "d367f50f7c0ef933feb236aef565b86b07aea77ffd0ade1164c8af7a70a89d3e",
+              "size": 49803521
+            },
+            {
+              "platform": "linux",
+              "arch": "arm64",
+              "format": "appimage",
+              "file": "rdSkimmer-2.1.0-aarch64.AppImage",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.1.0/rdSkimmer-2.1.0-aarch64.AppImage",
+              "sha256": "b68100c6aa3ad74e4b689e9c309218476946483406f0fbfa78e993104f2a1fe9",
+              "size": 43977224
+            },
+            {
+              "platform": "linux",
+              "arch": "arm64",
+              "format": "tar.gz",
+              "file": "rdSkimmer-2.1.0-linux-arm64.tar.gz",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.1.0/rdSkimmer-2.1.0-linux-arm64.tar.gz",
+              "sha256": "790bdbc87dc6d762b0054c19e0180666ac9abd90446a791a8bd444298b676942",
+              "size": 47400720
+            },
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "format": "appimage",
+              "file": "rdSkimmer-2.1.0-x86_64.AppImage",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.1.0/rdSkimmer-2.1.0-x86_64.AppImage",
+              "sha256": "b22b09d0f762f853cd041560e8f93a0b2cf128a54cff7d6a6a3db3e0073fefd6",
+              "size": 46852600
+            },
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "format": "tar.gz",
+              "file": "rdSkimmer-2.1.0-linux-x64.tar.gz",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.1.0/rdSkimmer-2.1.0-linux-x64.tar.gz",
+              "sha256": "72ed9b01023b14909906a3d2e30b55b94b9d0abbbe6af13190e79355cea0ee48",
+              "size": 50343830
+            },
+            {
+              "platform": "linux",
+              "arch": "arm64",
+              "format": "tar.gz",
+              "variant": "cli",
+              "file": "rdskimmer-cli-2.1.0-linux-arm64.tar.gz",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.1.0/rdskimmer-cli-2.1.0-linux-arm64.tar.gz",
+              "sha256": "b526c8f3dbef352ee2862f036d995a9463c39fd727bc79fec266c118287336ef",
+              "size": 37446960
+            },
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "format": "tar.gz",
+              "variant": "cli",
+              "file": "rdskimmer-cli-2.1.0-linux-x64.tar.gz",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.1.0/rdskimmer-cli-2.1.0-linux-x64.tar.gz",
+              "sha256": "5ec84b07e64a5e97178da672bbb43c156e34fb232a23d4e68a46e6de57794f5f",
+              "size": 39723648
+            }
+          ]
+        },
+        {
+          "version": "2.0.0",
+          "tag": "rdSkimmer-2.0.0",
+          "date": "2026-11-30T03:28:58Z",
+          "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.0.0",
+          "source_commit": "27f9ea59756c662e8e21ea117cd5463357b9620d",
+          "source_commits": {
+            "windows": "27f9ea59756c662e8e21ea117cd5463357b9620d"
+          },
+          "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.0.0/SHA256SUMS",
+          "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.0.0/PROVENANCE.json",
+          "downloads": [
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "format": "inno",
+              "file": "rdSkimmer-2.0.0-setup.exe",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.0.0/rdSkimmer-2.0.0-setup.exe",
+              "sha256": "30799bd506cc2009b1dc54861e9ce8037fe0629d74c9325f18a4a129deab1e9e",
+              "size": 57239322
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rdagent",
+      "name": "rdAgent",
+      "formerly": "OM0RX-xAgent",
+      "summary": "Remote station agent built for a FlexRadio FLEX-8400 with an Elecraft KPA500 and KAT500.",
+      "role": "station",
+      "platforms": [
+        "windows"
+      ],
+      "page": "https://rdsuite.om0rx.com/rdagent",
+      "source_repository": "Red-Dingo-Ham-Radio-Software/om0rx-rdAgent",
+      "installer_format": "inno",
+      "registration": true,
+      "releases": [
+        {
+          "version": "3.11.13",
+          "tag": "rdAgent-3.11.13",
+          "date": "2026-12-07T04:08:39Z",
+          "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.11.13",
+          "source_commit": "fff913b57cbd0c154f149e0a4a2874fc2b750fc6",
+          "source_commits": {
+            "windows": "fff913b57cbd0c154f149e0a4a2874fc2b750fc6"
+          },
+          "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdAgent-3.11.13/SHA256SUMS",
+          "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdAgent-3.11.13/PROVENANCE.json",
+          "downloads": [
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "format": "inno",
+              "file": "rdAgent-3.11.13-windows-x64-setup.exe",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdAgent-3.11.13/rdAgent-3.11.13-windows-x64-setup.exe",
+              "sha256": "1da674c72b47869892a57119339777260629ff64cb7a9c78f04a93449feff02f",
+              "size": 78597700
+            }
+          ]
+        },
+        {
+          "version": "3.11.12",
+          "tag": "rdAgent-3.11.12",
+          "date": "2026-12-07T03:31:49Z",
+          "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.11.12",
+          "source_commit": "10eabbc5aaa85f7579027c5f1ae0e552d598557a",
+          "source_commits": {
+            "windows": "10eabbc5aaa85f7579027c5f1ae0e552d598557a"
+          },
+          "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdAgent-3.11.12/SHA256SUMS",
+          "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdAgent-3.11.12/PROVENANCE.json",
+          "downloads": [
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "format": "inno",
+              "file": "rdAgent-3.11.12-windows-x64-setup.exe",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdAgent-3.11.12/rdAgent-3.11.12-windows-x64-setup.exe",
+              "sha256": "14af1b46f0b6761e63eca07f60499734510fe47efd858e8148f1f0e3f232debf",
+              "size": 78590808
+            }
+          ]
+        },
+        {
+          "version": "3.10.0",
+          "tag": "rdAgent-3.10.0",
+          "date": "2026-12-05T12:46:09Z",
+          "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.10.0",
+          "source_commit": "6f3e6e7def06d54f525a09b258c357193e7089fe",
+          "source_commits": {
+            "windows": "6f3e6e7def06d54f525a09b258c357193e7089fe"
+          },
+          "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdAgent-3.10.0/SHA256SUMS",
+          "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdAgent-3.10.0/PROVENANCE.json",
+          "downloads": [
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "format": "inno",
+              "file": "rdAgent-3.10.0-windows-x64-setup.exe",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdAgent-3.10.0/rdAgent-3.10.0-windows-x64-setup.exe",
+              "sha256": "817e04b5c3371e6bbbc7421e655bfa3e2f9220be5a3b92b66bcd339dba305536",
+              "size": 78544523
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rdcat",
+      "name": "rdCat",
+      "formerly": "OM0RX-xCat",
+      "summary": "Mac companion for RUMlog users: CAT and rigctld bridge for FlexRadio, locally and through SmartLink.",
+      "role": "companion",
+      "platforms": [
+        "macos"
+      ],
+      "page": "https://rdsuite.om0rx.com/rdcat",
+      "source_repository": "Red-Dingo-Ham-Radio-Software/om0rx-rdCat",
+      "registration": true,
+      "releases": [
+        {
+          "version": "2.0.0",
+          "tag": "rdCat-2.0.0",
+          "date": "2026-11-30T11:18:29Z",
+          "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdCat-2.0.0",
+          "source_commit": "6c7ad0e076755d4f36615791cd53bfe9d606417c",
+          "source_commits": {
+            "macos": "6c7ad0e076755d4f36615791cd53bfe9d606417c"
+          },
+          "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdCat-2.0.0/SHA256SUMS",
+          "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdCat-2.0.0/PROVENANCE.json",
+          "downloads": [
+            {
+              "platform": "macos",
+              "arch": "arm64",
+              "format": "zip",
+              "file": "rdCat-2.0.0-macOS-arm64.zip",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdCat-2.0.0/rdCat-2.0.0-macOS-arm64.zip",
+              "sha256": "89b93c3cee46f46b479f2a976a8d704b7b5e5b5984077ead87aa88f1fd2a5a34",
+              "size": 3403428
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rdcluster",
+      "name": "rdCluster",
+      "formerly": "OM0RX-xCluster",
+      "summary": "Mac companion for RUMlog users: DX cluster client with the logbook status of every spot.",
+      "role": "companion",
+      "platforms": [
+        "macos"
+      ],
+      "page": "https://rdsuite.om0rx.com/rdcluster",
+      "source_repository": "Red-Dingo-Ham-Radio-Software/om0rx-rdCluster",
+      "registration": true,
+      "releases": [
+        {
+          "version": "2.0.0",
+          "tag": "rdCluster-2.0.0",
+          "date": "2026-11-30T10:19:20Z",
+          "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdCluster-2.0.0",
+          "source_commit": "d74b5f455a726631df7b95c8a72d1b548c8cb4cf",
+          "source_commits": {
+            "macos": "d74b5f455a726631df7b95c8a72d1b548c8cb4cf"
+          },
+          "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdCluster-2.0.0/SHA256SUMS",
+          "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdCluster-2.0.0/PROVENANCE.json",
+          "downloads": [
+            {
+              "platform": "macos",
+              "arch": "arm64",
+              "format": "zip",
+              "file": "rdCluster-2.0.0-macOS-arm64.zip",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdCluster-2.0.0/rdCluster-2.0.0-macOS-arm64.zip",
+              "sha256": "26e96476fdc531f43c2b500706334bbfc4fd3f54fc0fca83bb11577a4ec83f09",
+              "size": 3207205
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rdbridge",
+      "name": "rdBridge",
+      "formerly": "OM0RX-xBridge",
+      "summary": "Mac companion for RUMlog users: two-way synchronisation between RUMlog and Wavelog.",
+      "role": "companion",
+      "platforms": [
+        "macos"
+      ],
+      "page": "https://rdsuite.om0rx.com/rdbridge",
+      "source_repository": "Red-Dingo-Ham-Radio-Software/om0rx-rdBridge",
+      "registration": true,
+      "releases": [
+        {
+          "version": "2.0.1",
+          "tag": "rdBridge-2.0.1",
+          "date": "2026-11-30T23:20:11Z",
+          "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdBridge-2.0.1",
+          "source_commit": "bd76e888b5b3389a3bc3904778f8142b95c0ebf0",
+          "source_commits": {
+            "macos": "bd76e888b5b3389a3bc3904778f8142b95c0ebf0"
+          },
+          "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdBridge-2.0.1/SHA256SUMS",
+          "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdBridge-2.0.1/PROVENANCE.json",
+          "downloads": [
+            {
+              "platform": "macos",
+              "arch": "arm64",
+              "format": "zip",
+              "file": "rdBridge-2.0.1-macOS-arm64.zip",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdBridge-2.0.1/rdBridge-2.0.1-macOS-arm64.zip",
+              "sha256": "b19554881ab785ea451f55065cd1828ad98e614cc7720d8e3fd854a39562b7eb",
+              "size": 2708613
+            }
+          ]
+        },
+        {
+          "version": "2.0.0",
+          "tag": "rdBridge-2.0.0",
+          "date": "2026-11-30T10:55:20Z",
+          "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdBridge-2.0.0",
+          "source_commit": "3cedd6dacf6592e760c86d9aa2c6f1b7816d419a",
+          "source_commits": {
+            "macos": "3cedd6dacf6592e760c86d9aa2c6f1b7816d419a"
+          },
+          "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdBridge-2.0.0/SHA256SUMS",
+          "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdBridge-2.0.0/PROVENANCE.json",
+          "downloads": [
+            {
+              "platform": "macos",
+              "arch": "arm64",
+              "format": "zip",
+              "file": "rdBridge-2.0.0-macOS-arm64.zip",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdBridge-2.0.0/rdBridge-2.0.0-macOS-arm64.zip",
+              "sha256": "c1176ccb1313f2543332a484c7c8b34055d994a7fdaf4efc805aebfc2f82fb91",
+              "size": 2709210
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
