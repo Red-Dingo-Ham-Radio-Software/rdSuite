@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-11T10:04:05Z",
+  "updated": "2026-12-11T12:56:08Z",
   "site": "https://rdsuite.om0rx.com",
   "apps": [
     {
@@ -460,6 +460,29 @@
       "registration": true,
       "releases": [
         {
+          "version": "2.0.1",
+          "tag": "rdCat-2.0.1",
+          "date": "2026-12-11T10:53:56Z",
+          "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdCat-2.0.1",
+          "source_commit": "a45c46c9dfbd0bc882c829432d3c789d4a001010",
+          "source_commits": {
+            "macos": "a45c46c9dfbd0bc882c829432d3c789d4a001010"
+          },
+          "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdCat-2.0.1/SHA256SUMS",
+          "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdCat-2.0.1/PROVENANCE.json",
+          "downloads": [
+            {
+              "platform": "macos",
+              "arch": "arm64",
+              "format": "zip",
+              "file": "rdCat-2.0.1-macOS-arm64.zip",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdCat-2.0.1/rdCat-2.0.1-macOS-arm64.zip",
+              "sha256": "970aeb315294f65d224a838b5e564fe8addebc28664831bb9054b2b49434d1c3",
+              "size": 3461927
+            }
+          ]
+        },
+        {
           "version": "2.0.0",
           "tag": "rdCat-2.0.0",
           "date": "2026-11-30T11:18:29Z",
@@ -498,6 +521,29 @@
       "registration": true,
       "releases": [
         {
+          "version": "2.0.1",
+          "tag": "rdCluster-2.0.1",
+          "date": "2026-12-11T10:53:57Z",
+          "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdCluster-2.0.1",
+          "source_commit": "9d107b20bde9806bd6c39f1bcc3aebaf9c8f2abb",
+          "source_commits": {
+            "macos": "9d107b20bde9806bd6c39f1bcc3aebaf9c8f2abb"
+          },
+          "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdCluster-2.0.1/SHA256SUMS",
+          "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdCluster-2.0.1/PROVENANCE.json",
+          "downloads": [
+            {
+              "platform": "macos",
+              "arch": "arm64",
+              "format": "zip",
+              "file": "rdCluster-2.0.1-macOS-arm64.zip",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdCluster-2.0.1/rdCluster-2.0.1-macOS-arm64.zip",
+              "sha256": "645e2f38ee26ef90daf4ced54c5704245fc7c8705e095716d30c1f9af63f6730",
+              "size": 3263343
+            }
+          ]
+        },
+        {
           "version": "2.0.0",
           "tag": "rdCluster-2.0.0",
           "date": "2026-11-30T10:19:20Z",
@@ -535,6 +581,29 @@
       "source_repository": "Red-Dingo-Ham-Radio-Software/om0rx-rdBridge",
       "registration": true,
       "releases": [
+        {
+          "version": "2.0.2",
+          "tag": "rdBridge-2.0.2",
+          "date": "2026-12-11T10:53:57Z",
+          "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdBridge-2.0.2",
+          "source_commit": "dc7467fd7399cc98d11842a0947c0526d0471aa7",
+          "source_commits": {
+            "macos": "dc7467fd7399cc98d11842a0947c0526d0471aa7"
+          },
+          "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdBridge-2.0.2/SHA256SUMS",
+          "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdBridge-2.0.2/PROVENANCE.json",
+          "downloads": [
+            {
+              "platform": "macos",
+              "arch": "arm64",
+              "format": "zip",
+              "file": "rdBridge-2.0.2-macOS-arm64.zip",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdBridge-2.0.2/rdBridge-2.0.2-macOS-arm64.zip",
+              "sha256": "97edfa05fd282ca0469b011c82c4e98378b2832f53145a12900ec9f605b5e094",
+              "size": 2764760
+            }
+          ]
+        },
         {
           "version": "2.0.1",
           "tag": "rdBridge-2.0.1",
