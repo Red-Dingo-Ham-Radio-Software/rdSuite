@@ -1,0 +1,30 @@
+{
+  "_comment": "Store identity per program. identity and publisher come from Partner Center (Product identity page) once the name is reserved; until then they are null and build-msix.ps1 refuses to pack.",
+  "publisherDisplayName": "Oliver Bross OM0RX",
+  "apps": {
+    "rdlog": {
+      "displayName": "rdLog",
+      "description": "Contest and everyday logging for radio amateurs",
+      "executable": "xlog-prototype.exe",
+      "protocol": "rdlog",
+      "identity": null,
+      "publisher": null
+    },
+    "rdskimmer": {
+      "displayName": "rdSkimmer",
+      "description": "CW skimmer for radio amateurs",
+      "executable": "rdSkimmer.exe",
+      "protocol": "rdskimmer",
+      "identity": null,
+      "publisher": null
+    },
+    "rdnexus": {
+      "displayName": "rdNexus",
+      "description": "Station hub for radio amateurs",
+      "executable": "rdNexus.exe",
+      "protocol": null,
+      "identity": null,
+      "publisher": null
+    }
+  }
+}
