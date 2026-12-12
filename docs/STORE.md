@@ -39,5 +39,13 @@ higher version than the last.
 - **Updates:** the Store updates the program. When it runs with a package identity
   (`GetCurrentPackageFullName` succeeds), the "version X is available" notice from suite.json should
   say "update it from the Microsoft Store" and must not offer a download.
+- **Start at sign-in:** a packaged program must not write the `Run` key: its path names the
+  version's folder under `WindowsApps`, which the Store replaces at every update, and the entry
+  outlives an uninstall. A program with that setting declares a startup task (`startupTask` in
+  `apps.json`, declared off; rdNexus: `rdNexusStartup`) and switches it with WinRT's `StartupTask`
+  when it has a package identity. rdNexus does so from 2.0.1; the operator can also switch it in
+  Task Manager ▸ Startup apps.
+- **No self-updater:** a Store package must not download or run an installer. rdLog and rdNexus
+  have none; rdNexus's "Check for updates" names the Store in the Store build (from 2.0.1).
 - **Data:** file and registry virtualization is off, so the Store and installer builds use the same
   AppData folders. Uninstalling the Store version leaves that data in place, as the installers do.

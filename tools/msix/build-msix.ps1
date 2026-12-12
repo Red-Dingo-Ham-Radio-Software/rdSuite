@@ -53,6 +53,13 @@ try {
   if ($a.protocol) {
     $protocol = "<uap:Extension Category=`"windows.protocol`"><uap:Protocol Name=`"$($a.protocol)`"><uap:DisplayName>$(& $esc $a.displayName) activation link</uap:DisplayName></uap:Protocol></uap:Extension>"
   }
+  # Start at sign-in: a startup task the program switches itself (WinRT StartupTask), off until
+  # the operator turns it on. Its TaskId is the one the program asks for, never a Run key, whose
+  # path would name this version's install folder and break at the first Store update.
+  $startup = ''
+  if ($a.startupTask) {
+    $startup = "<desktop:Extension Category=`"windows.startupTask`" Executable=`"$(& $esc $a.executable)`" EntryPoint=`"Windows.FullTrustApplication`"><desktop:StartupTask TaskId=`"$(& $esc $a.startupTask)`" Enabled=`"false`" DisplayName=`"$(& $esc $a.displayName)`" /></desktop:Extension>"
+  }
   $manifest = (Get-Content (Join-Path $PSScriptRoot 'AppxManifest.template.xml') -Raw).
     Replace('{IDENTITY}', (& $esc $a.identity)).
     Replace('{PUBLISHER}', (& $esc $a.publisher)).
@@ -62,8 +69,10 @@ try {
     Replace('{PUBLISHER_DISPLAY_NAME}', (& $esc $cfg.publisherDisplayName)).
     Replace('{DESCRIPTION}', (& $esc $a.description)).
     Replace('{EXECUTABLE}', (& $esc $a.executable)).
-    Replace('{PROTOCOL_EXTENSION}', $protocol)
-  if (-not $a.protocol) { $manifest = $manifest.Replace('<Extensions></Extensions>', '') }
+    Replace('{PROTOCOL_EXTENSION}', $protocol).
+    Replace('{STARTUP_EXTENSION}', $startup)
+  if (-not $protocol -and -not $startup) { $manifest = $manifest.Replace('<Extensions></Extensions>', '') }
+  [xml]$manifest | Out-Null # a malformed manifest stops here, before makeappx
   [IO.File]::WriteAllText((Join-Path $work 'AppxManifest.xml'), $manifest, (New-Object Text.UTF8Encoding $false))
 
   $makeappx = Get-ChildItem "${env:ProgramFiles(x86)}\Windows Kits\10\bin\*\x64\makeappx.exe" -ErrorAction SilentlyContinue |

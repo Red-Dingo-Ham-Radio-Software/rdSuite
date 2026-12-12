@@ -27,6 +27,7 @@
       "description": "Station hub for radio amateurs",
       "executable": "rdNexus.exe",
       "protocol": null,
+      "startupTask": "rdNexusStartup",
       "identity": "RedDingo.rdNexus",
       "publisher": "CN=9C2E6426-876D-49E5-8C22-234A88B126EB",
       "storeId": "9P7F1R8295WM",
