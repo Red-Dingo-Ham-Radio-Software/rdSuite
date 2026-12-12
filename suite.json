@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-12T11:09:09Z",
+  "updated": "2026-12-12T23:48:57Z",
   "site": "https://rdsuite.om0rx.com",
   "apps": [
     {
@@ -596,6 +596,45 @@
               "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdAgent-3.10.0/rdAgent-3.10.0-windows-x64-setup.exe",
               "sha256": "817e04b5c3371e6bbbc7421e655bfa3e2f9220be5a3b92b66bcd339dba305536",
               "size": 78544523
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rdremote",
+      "name": "rdRemote",
+      "formerly": "Red Dingo Remote",
+      "summary": "Remote station software: a FlexRadio or TCI radio in the browser, for a club or your own station. 14-day trial, then a yearly subscription.",
+      "role": "station",
+      "platforms": [
+        "windows"
+      ],
+      "page": "https://rdsuite.om0rx.com/rdremote",
+      "source_repository": "oliverbross/Red-Dingo-Remote-Web-Station",
+      "installer_format": "inno",
+      "registration": true,
+      "releases": [
+        {
+          "version": "1.0.0",
+          "tag": "rdRemote-1.0.0",
+          "date": "2026-12-12T23:48:57Z",
+          "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdRemote-1.0.0",
+          "source_commit": "d6ceaf527a941e01884d62c3d5c6bf2d10deeb4a",
+          "source_commits": {
+            "windows": "d6ceaf527a941e01884d62c3d5c6bf2d10deeb4a"
+          },
+          "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdRemote-1.0.0/SHA256SUMS",
+          "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdRemote-1.0.0/PROVENANCE.json",
+          "downloads": [
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "format": "inno",
+              "file": "rdRemote-1.0.0-windows-x64-setup.exe",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdRemote-1.0.0/rdRemote-1.0.0-windows-x64-setup.exe",
+              "sha256": "f54f95b0a114a36103223a346604e6e33fd9b4401be1e8488dda4ff7ef17ce29",
+              "size": 22452124
             }
           ]
         }
