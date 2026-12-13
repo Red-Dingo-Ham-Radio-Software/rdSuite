@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-13T00:20:31Z",
+  "updated": "2026-12-13T11:40:11Z",
   "site": "https://rdsuite.om0rx.com",
   "apps": [
     {
@@ -19,6 +19,48 @@
       "installer_format": "nsis",
       "registration": true,
       "releases": [
+        {
+          "version": "3.0.5",
+          "tag": "rdLog-3.0.5",
+          "date": "2026-12-13T11:40:11Z",
+          "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.5",
+          "source_commit": "f89a39149bb9126cd9aeee45f40dc79ded9edb1b",
+          "source_commits": {
+            "macos": "f89a39149bb9126cd9aeee45f40dc79ded9edb1b",
+            "linux": "f89a39149bb9126cd9aeee45f40dc79ded9edb1b"
+          },
+          "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.5/SHA256SUMS",
+          "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.5/PROVENANCE.json",
+          "downloads": [
+            {
+              "platform": "macos",
+              "arch": "arm64",
+              "format": "dmg",
+              "file": "rdLog-3.0.5-macOS-arm64.dmg",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.5/rdLog-3.0.5-macOS-arm64.dmg",
+              "sha256": "2350c9b42311db2d7ebb48a7aab1908a113fd6c4f662e7ca231a3bae31d90642",
+              "size": 40408270
+            },
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "format": "deb",
+              "file": "rdLog-3.0.5-Linux-x64.deb",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.5/rdLog-3.0.5-Linux-x64.deb",
+              "sha256": "08c81b50eb5070a9ed00c98d492b04cbbba4129bf7c09f9c54da6eeae03e86ee",
+              "size": 67087052
+            },
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "format": "tar.gz",
+              "file": "rdLog-3.0.5-Linux-x64.tar.gz",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.5/rdLog-3.0.5-Linux-x64.tar.gz",
+              "sha256": "7c534cc1e282a592b6da043151624690d822c0304ea6b94147d3d38e51402584",
+              "size": 88835837
+            }
+          ]
+        },
         {
           "version": "3.0.4",
           "tag": "rdLog-3.0.4",
