@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-12T23:48:57Z",
+  "updated": "2026-12-13T00:20:31Z",
   "site": "https://rdsuite.om0rx.com",
   "apps": [
     {
@@ -523,13 +523,66 @@
       "summary": "Remote station agent built for a FlexRadio FLEX-8400 with an Elecraft KPA500 and KAT500.",
       "role": "station",
       "platforms": [
-        "windows"
+        "windows",
+        "macos",
+        "linux"
       ],
       "page": "https://rdsuite.om0rx.com/rdagent",
       "source_repository": "Red-Dingo-Ham-Radio-Software/om0rx-rdAgent",
       "installer_format": "inno",
       "registration": true,
       "releases": [
+        {
+          "version": "3.12.0",
+          "tag": "rdAgent-3.12.0",
+          "date": "2026-12-13T00:20:31Z",
+          "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.12.0",
+          "source_commit": "dbf4072d3e390263b4bc35d185b24db0a19db639",
+          "source_commits": {
+            "macos": "dbf4072d3e390263b4bc35d185b24db0a19db639",
+            "linux": "dbf4072d3e390263b4bc35d185b24db0a19db639"
+          },
+          "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdAgent-3.12.0/SHA256SUMS",
+          "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdAgent-3.12.0/PROVENANCE.json",
+          "downloads": [
+            {
+              "platform": "macos",
+              "arch": "arm64",
+              "format": "tar.gz",
+              "file": "rdAgent-3.12.0-macos-arm64.tar.gz",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdAgent-3.12.0/rdAgent-3.12.0-macos-arm64.tar.gz",
+              "sha256": "f26e40b4dfc456910260124f5a0a95664389a9bab487b617cf6681fc81eaa6dd",
+              "size": 22009785
+            },
+            {
+              "platform": "macos",
+              "arch": "x86_64",
+              "format": "tar.gz",
+              "file": "rdAgent-3.12.0-macos-x86_64.tar.gz",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdAgent-3.12.0/rdAgent-3.12.0-macos-x86_64.tar.gz",
+              "sha256": "e65883ca4f0d132a994d116e70ea4c7445a13fcaac9cdfe9ee22cbd0341558be",
+              "size": 22580480
+            },
+            {
+              "platform": "linux",
+              "arch": "arm64",
+              "format": "tar.gz",
+              "file": "rdAgent-3.12.0-linux-arm64.tar.gz",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdAgent-3.12.0/rdAgent-3.12.0-linux-arm64.tar.gz",
+              "sha256": "67dff25220212ba65e90b7794a279004a79847648ce5ce55124c2f3c08041203",
+              "size": 29211100
+            },
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "format": "tar.gz",
+              "file": "rdAgent-3.12.0-linux-x86_64.tar.gz",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdAgent-3.12.0/rdAgent-3.12.0-linux-x86_64.tar.gz",
+              "sha256": "30b493368010fe2782c01577144c3678ab772b138b1df0fa8d266fbce9c3be97",
+              "size": 29182261
+            }
+          ]
+        },
         {
           "version": "3.11.13",
           "tag": "rdAgent-3.11.13",

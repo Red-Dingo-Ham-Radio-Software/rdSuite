@@ -25,7 +25,7 @@ Ham radio software developed by Oliver Bross, OM0RX. Downloads are on the [Relea
 | Keep your log, chase DX and run contests | **rdLog**: the centre of the suite; it works fine on its own |
 | Work FT8, FT4 and other digital modes | add **rdNexus**: every QSO lands in your rdLog log |
 | See every CW signal on the band, decoded | add **rdSkimmer**: its spots and decoded text show up in rdLog |
-| Operate your own FLEX-8400 station remotely | add **rdAgent** on the Windows PC beside the radio |
+| Operate your own FLEX-8400 station remotely | add **rdAgent** on the computer beside the radio (Windows, Mac or Linux) |
 | Keep using RUMlogNG on the Mac | **rdCat**, **rdCluster** and **rdBridge**, the Mac companions below |
 
 | Program | What it does | Windows | macOS | Linux |
@@ -33,7 +33,7 @@ Ham radio software developed by Oliver Bross, OM0RX. Downloads are on the [Relea
 | **rdLog** | Logbook: contesting with Cabrillo, DX cluster, awards, Wavelog sync, station control | [3.0.2](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.2) | [3.0.2](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.2) | [3.0.2](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.2) |
 | **rdNexus** | All-mode operations centre (free, GPL, [source](https://github.com/Red-Dingo-Ham-Radio-Software/om0rx-rdNexus)) | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.0) | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.0) | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.0) |
 | **rdSkimmer** | Neural CW skimmer for FlexRadio, TCI radios, receive-only SDRs and radios on USB | [2.1.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.1.0) | [2.1.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.1.0) | [2.1.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.1.0) |
-| **rdAgent** | Remote station agent built for a FLEX-8400 with an Elecraft KPA500 and KAT500 | [3.11.13](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.11.13) | | |
+| **rdAgent** | Remote station agent built for a FLEX-8400 with an Elecraft KPA500 and KAT500 | [3.11.13](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.11.13) | [3.12.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.12.0) | [3.12.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.12.0) |
 
 **Mac companions for RUMlog users.** rdCat, rdCluster and rdBridge grew up around RUMlogNG on the Mac. They stay available and receive fixes; new features go into rdLog.
 
@@ -65,9 +65,9 @@ Every release carries `SHA256SUMS` and `PROVENANCE.json` (the source commit of e
 
 Download `rdSkimmer-<version>-setup.exe` from the [latest release](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/latest) and run it. No administrator rights are needed. It replaces an earlier OM0RX-xSkimmer and keeps its settings. On a Mac (Apple Silicon) or Linux PC (x64 or arm64), download the dmg, tarball or AppImage from the [2.1.0 release](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.1.0); its notes explain how to install them.
 
-## rdAgent (Windows)
+## rdAgent (Windows, macOS, Linux)
 
-**rdAgent by OM0RX** is the remote station agent for a FlexRadio FLEX-8400 with an Elecraft KPA500 amplifier and KAT500 tuner. It runs on the Windows PC beside the radio and is the only program that talks to the radio, the amplifier and the tuner. rdCat, rdLog and other rdSuite clients reach it privately over Tailscale, wherever you are.
+**rdAgent by OM0RX** is the remote station agent for a FlexRadio FLEX-8400 with an Elecraft KPA500 amplifier and KAT500 tuner. It runs on the computer beside the radio (Windows, macOS or Linux) and is the only program that talks to the radio, the amplifier and the tuner. rdCat, rdLog and other rdSuite clients reach it privately over Tailscale, wherever you are.
 
 ![rdAgent station monitor](screenshots/rdAgent/station-monitor.png)
 
@@ -96,6 +96,8 @@ Download `rdSkimmer-<version>-setup.exe` from the [latest release](https://githu
 | ![Connection settings](screenshots/rdAgent/settings-connection.png) | ![Operate confirmation](screenshots/rdAgent/operate-confirm.png) |
 
 Download `rdAgent-<version>-windows-x64-setup.exe` from the [rdAgent release](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.11.13) and run it. No administrator rights, Python or .NET are needed. Then open **rdAgent** from the Start menu, choose **Agent → Settings…** and enter the FLEX address, your GUI station, the KPA500 and KAT500 ports and the antennas and drive per band. The installer replaces an earlier source-based rdAgent or OM0RX-xAgent and keeps its configuration.
+
+**macOS and Linux:** download the package for your computer from the [3.12.0 release](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.12.0): `macos-arm64` (Apple silicon) or `macos-x86_64` (Intel) for macOS 11 or later, `linux-x86_64` or `linux-arm64` (Raspberry Pi 4/5) for Linux with systemd. Unpack it and run `./install.sh` as the user who will run rdAgent; no administrator rights or Python are needed. rdAgent runs as a background service and its station monitor is a web page, the console, at http://127.0.0.1:8840/console. Set the FLEX address and the KPA500 and KAT500 ports as described in `docs/USER_GUIDE.md` in the package. The macOS packages are signed and notarized. Run only one rdAgent per station.
 
 ## rdNexus (Windows, macOS, Linux)
 
