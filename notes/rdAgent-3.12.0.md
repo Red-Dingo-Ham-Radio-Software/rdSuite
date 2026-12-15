@@ -32,7 +32,7 @@ The first installation creates the configuration with a new random access token.
 Run only one rdAgent per station: never run it on a second computer against the same radio, amplifier and tuner while another rdAgent (for example the Windows one) is running.
 
 SHA-256:
-- `rdAgent-3.12.0-windows-x64-setup.exe`: `<SHA-256 of the setup file>`
+- `rdAgent-3.12.0-windows-x64-setup.exe`: `b2dab6f1ec3dd6b110694786acc438978003a6f0293dbc189e733ddbeb9d0ec9`
 - `rdAgent-3.12.0-macos-arm64.tar.gz`: `f26e40b4dfc456910260124f5a0a95664389a9bab487b617cf6681fc81eaa6dd`
 - `rdAgent-3.12.0-macos-x86_64.tar.gz`: `e65883ca4f0d132a994d116e70ea4c7445a13fcaac9cdfe9ee22cbd0341558be`
 - `rdAgent-3.12.0-linux-x86_64.tar.gz`: `30b493368010fe2782c01577144c3678ab772b138b1df0fa8d266fbce9c3be97`
