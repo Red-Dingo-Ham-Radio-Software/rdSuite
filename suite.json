@@ -700,7 +700,7 @@
       "id": "rdremote",
       "name": "rdRemote",
       "formerly": "Red Dingo Remote",
-      "summary": "Remote station software: a FlexRadio or TCI radio in the browser, for a club or your own station. 14-day trial, then a yearly subscription.",
+      "summary": "Remote station software: a FlexRadio or TCI radio in the browser, for a club or your own station. 30-day free trial, then a licence you buy once and keep.",
       "role": "station",
       "platforms": [
         "windows"
