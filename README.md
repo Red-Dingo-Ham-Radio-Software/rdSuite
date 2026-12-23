@@ -30,9 +30,9 @@ Ham radio software developed by Oliver Bross, OM0RX. Downloads are on the [Relea
 
 | Program | What it does | Windows | macOS | Linux |
 |---|---|---|---|---|
-| **rdLog** | Logbook: contesting with Cabrillo, DX cluster, awards, Wavelog sync, station control | [3.0.2](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.2) | [3.0.2](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.2) | [3.0.2](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.2) |
-| **rdNexus** | All-mode operations centre (free, GPL, [source](https://github.com/Red-Dingo-Ham-Radio-Software/om0rx-rdNexus)) | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.0) | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.0) | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.0) |
-| **rdSkimmer** | Neural CW skimmer for FlexRadio, TCI radios, receive-only SDRs and radios on USB | [2.1.4](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.1.4) | [2.1.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.1.0) | [2.1.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.1.0) |
+| **rdLog** | Logbook: contesting with Cabrillo, DX cluster, awards, Wavelog sync, station control | [3.0.6](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.6) | [3.0.6](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.6) | [3.0.6](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.6) |
+| **rdNexus** | All-mode operations centre (free, GPL, [source](https://github.com/Red-Dingo-Ham-Radio-Software/om0rx-rdNexus)) | [2.0.1](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.1) | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.0) | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.0) |
+| **rdSkimmer** | Neural CW skimmer for FlexRadio, TCI radios, receive-only SDRs and radios on USB | [2.1.4](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.1.4) | [2.1.1](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.1.1) | [2.1.1](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.1.1) |
 | **rdAgent** | Remote station agent built for a FLEX-8400 with an Elecraft KPA500 and KAT500 | [3.12.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.12.0) | [3.12.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.12.0) | [3.12.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.12.0) |
 | **rdRemote** | Remote station software: a FlexRadio or TCI radio in the browser, for a club or your own station (30-day free trial, then a licence you buy once) | [1.3.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdRemote-1.3.0) | – | – |
 
@@ -40,9 +40,9 @@ Ham radio software developed by Oliver Bross, OM0RX. Downloads are on the [Relea
 
 | Program | What it does | macOS |
 |---|---|---|
-| **rdCat** | CAT and rigctld bridge for FlexRadio and SmartLink | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdCat-2.0.0) |
-| **rdCluster** | DX cluster client with logbook status for every spot | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdCluster-2.0.0) |
-| **rdBridge** | Two-way sync between RUMlog and Wavelog | [2.0.1](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdBridge-2.0.1) |
+| **rdCat** | CAT and rigctld bridge for FlexRadio and SmartLink | [2.0.1](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdCat-2.0.1) |
+| **rdCluster** | DX cluster client with logbook status for every spot | [2.0.1](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdCluster-2.0.1) |
+| **rdBridge** | Two-way sync between RUMlog and Wavelog | [2.0.2](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdBridge-2.0.2) |
 
 ### Verifying a download
 
@@ -64,7 +64,7 @@ Every release carries `SHA256SUMS` and `PROVENANCE.json` (the source commit of e
 - **Single-signal scope** with a classic decoder and AFC, DX alerts for a watch list, and Kenwood CAT so an amplifier can follow the band.
 - **N1MM+ spectrum**, IQ recording and playback of recordings.
 
-Download `rdSkimmer-<version>-setup.exe` from the [2.1.4 release](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.1.4) and run it. No administrator rights are needed. It replaces an earlier OM0RX-xSkimmer and keeps its settings. On a Mac (Apple Silicon) or Linux PC (x64 or arm64), download the dmg, tarball or AppImage from the [2.1.0 release](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.1.0); its notes explain how to install them.
+Download `rdSkimmer-<version>-setup.exe` from the [2.1.4 release](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.1.4) and run it. No administrator rights are needed. It replaces an earlier OM0RX-xSkimmer and keeps its settings. On a Mac (Apple Silicon) or Linux PC (x64 or arm64), download the dmg, tarball or AppImage from the [2.1.1 release](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.1.1); its notes explain how to install them.
 
 ## rdAgent (Windows, macOS, Linux)
 
