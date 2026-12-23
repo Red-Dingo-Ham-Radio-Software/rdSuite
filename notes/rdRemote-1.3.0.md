@@ -2,11 +2,11 @@
 
 rdRemote is remote station software: a small gateway runs on the shack PC next to the radio, and operators open a web page on a desktop, tablet or phone for a live panadapter and waterfall, low-latency audio and full control. It works with FlexRadio and TCI radios (SunSDR2 DX with ExpertSDR3, Thetis). Part of rdSuite by Oliver OM0RX.
 
-**New: Clean CW**
+**New: Clean CW (experimental)**
 - Plays received Morse as a clean tone without the noise, keyed with the other station's own timing. Each listener switches it on for themselves: Audio card → **Clean CW**, or Alt+Shift+B. It is off until you turn it on.
 - **Auto** (the default once it is on) plays the clean tone while the signal is good enough and sounds like Morse, and the live audio otherwise. **Always** plays only the clean tone. Pitch, threshold and a live-audio mix are adjustable.
 - It works best on one clear signal. On very weak signals Auto stays on live audio; when two equally strong stations are close together, switch it off. Decoders, replay and the station's recordings keep the original audio.
-- So far it has been measured with generated Morse, not yet widely tried on the air. Reports are welcome.
+- **Experimental in this version:** on real signals it can miss or add dots and dashes, above all when a weaker station answers a strong one, and Auto can switch often between the clean tone and the live audio. Do not rely on it for copying; an improved version is in work. It is off unless you turn it on.
 
 **New: Skim**
 - **◎ Skim** on the CW strip decodes the CW part of the panadapter for 2 or 5 minutes, or until stopped, and shows the callsigns in pink on the panadapter and in the spot list. It needs no DX cluster and no running rdSkimmer; the decoder comes with the installer.
