@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T23:15:52Z",
+  "updated": "2026-12-23T07:06:57Z",
   "site": "https://rdsuite.om0rx.com",
   "apps": [
     {
@@ -828,7 +828,7 @@
       "id": "rdremote",
       "name": "rdRemote",
       "formerly": "Red Dingo Remote",
-      "summary": "Remote station software: a FlexRadio or TCI radio in the browser, for a club or your own station. 14-day trial, then a yearly subscription.",
+      "summary": "Remote station software: a FlexRadio or TCI radio in the browser, for a club or your own station. 30-day free trial, then a licence you buy once and keep.",
       "role": "station",
       "platforms": [
         "windows"
@@ -838,6 +838,29 @@
       "installer_format": "inno",
       "registration": true,
       "releases": [
+        {
+          "version": "1.3.0",
+          "tag": "rdRemote-1.3.0",
+          "date": "2026-12-23T07:06:57Z",
+          "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdRemote-1.3.0",
+          "source_commit": "cf13c6beb14669dcc0a4b2f052ecd69f07c30e68",
+          "source_commits": {
+            "windows": "cf13c6beb14669dcc0a4b2f052ecd69f07c30e68"
+          },
+          "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdRemote-1.3.0/SHA256SUMS",
+          "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdRemote-1.3.0/PROVENANCE.json",
+          "downloads": [
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "format": "inno",
+              "file": "rdRemote-1.3.0-windows-x64-setup.exe",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdRemote-1.3.0/rdRemote-1.3.0-windows-x64-setup.exe",
+              "sha256": "919a804e301139463bb22d5f06c6d462461ef4462c59b79c9f248a1e03366148",
+              "size": 29518759
+            }
+          ]
+        },
         {
           "version": "1.2.0",
           "tag": "rdRemote-1.2.0",
