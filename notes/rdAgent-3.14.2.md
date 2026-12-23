@@ -1,4 +1,4 @@
-**rdAgent 3.14.2 for Windows** (x64, Windows 10 or 11). The macOS and Linux packages stay at [3.12.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.12.0) for now.
+**rdAgent 3.14.2 for Windows** (x64, Windows 10 or 11), **macOS** (Apple silicon and Intel, macOS 11 or later) **and Linux** (x86-64 and arm64, glibc 2.28 or later with systemd, for example Ubuntu 20.04+, Debian 10+ or Raspberry Pi OS 64-bit).
 
 rdAgent by OM0RX is the station agent for an Elecraft KPA500 amplifier and KAT500 tuner. It is part of rdSuite, ham radio software developed by Oliver OM0RX. It runs on the computer beside the radio, keeps the amplifier and tuner on the radio's band, and lets rdCat, rdLog and other rdSuite clients reach a FLEX station privately over Tailscale.
 
@@ -17,15 +17,42 @@ rdAgent by OM0RX is the station agent for an Elecraft KPA500 amplifier and KAT50
 - **Steadier alarms.** Slow replies from the KPA500 no longer show as short false alarms, and the window lists alarms that cleared in the last 15 minutes.
 - **SmartSDR panels** show only a fresh SWR, and no amplifier SWR while the KPA500 is in standby.
 
+**On macOS and Linux**
+
+- The list of radios and the one-click radio buttons are in the Windows tray only. On macOS and Linux the radio is set in `agent.json`: see *Other radios* in `docs/USER_GUIDE.md` in the package.
+- SunSDR and serial-port radios have been tested only on Windows.
+
 **Good to know**
 
 - Tested radios: FLEX-8400, SunSDR2 DX and RGO One (as Kenwood TS-480). Other models can be added but are not tested. Make the first test in receive, with the KPA500 in standby.
 - A radio you add starts not commissioned: Operate, Tune and remote PTT stay locked until you have checked its routes and band table and enabled commissioning for it.
 - Do not transmit through the KPA500 or KAT500 with a radio that is not the one in use in rdAgent.
 
-**Install:** download `rdAgent-3.14.2-windows-x64-setup.exe` below and run it. No administrator rights, Python or .NET are needed. It updates an earlier rdAgent and keeps the configuration; if the agent is running, setup asks first, then stops it safely (receive confirmed, KPA500 in standby) and starts the new version. The installer is not code-signed, so Windows SmartScreen may warn on first run: choose **More info → Run anyway**.
+**Install on Windows:** download `rdAgent-3.14.2-windows-x64-setup.exe` below and run it. No administrator rights, Python or .NET are needed. It updates an earlier rdAgent and keeps the configuration; if the agent is running, setup asks first, then stops it safely (receive confirmed, KPA500 in standby) and starts the new version. The installer is not code-signed, so Windows SmartScreen may warn on first run: choose **More info → Run anyway**.
+
+**Install on macOS and Linux:** download the package for your computer below:
+- Mac with Apple silicon: `rdAgent-3.14.2-macos-arm64.tar.gz`
+- Intel Mac: `rdAgent-3.14.2-macos-x86_64.tar.gz`
+- Linux PC: `rdAgent-3.14.2-linux-x86_64.tar.gz`
+- Raspberry Pi 4/5 or other 64-bit ARM Linux: `rdAgent-3.14.2-linux-arm64.tar.gz`
+
+Unpack it and run the install script as the user who will run rdAgent (not as root), for example:
+
+```sh
+tar -xzf rdAgent-3.14.2-macos-arm64.tar.gz
+cd rdAgent-3.14.2-macos-arm64
+./install.sh
+```
+
+It updates an earlier rdAgent and keeps the configuration. A first installation creates the configuration with a new random access token; then set the radio and the KPA500 and KAT500 serial ports as described in `docs/USER_GUIDE.md` in the package, and start the agent. The macOS packages are signed with the OM0RX Developer ID and notarized by Apple; be online the first time rdAgent starts so macOS can check that.
+
+Run only one rdAgent per station.
 
 SHA-256:
 - `rdAgent-3.14.2-windows-x64-setup.exe`: `dda1bf844489ed089f5a9a2e82a1e0f2d5e97850345488f8b27289331b37d6aa`
+- `rdAgent-3.14.2-macos-arm64.tar.gz`: `f268adc15deab2d7d5292a0b52b971e4661bc7a7a69c60456ad62adec0c14ada`
+- `rdAgent-3.14.2-macos-x86_64.tar.gz`: `5dd6216a5adb0429b23e9ec3120d271af458aa641720f8dd7b1e47adf497cf9f`
+- `rdAgent-3.14.2-linux-x86_64.tar.gz`: `f2c38aa4183953016ed26db2ae67bfe8b5c24a4ef3616b81664e50861fc667cc`
+- `rdAgent-3.14.2-linux-arm64.tar.gz`: `575748dfbcdaab05b8a8f60033feed338350a2083a73de105432fe0f09dcfff4`
 
 Support: oliver@om0rx.com · https://rdsuite.om0rx.com
