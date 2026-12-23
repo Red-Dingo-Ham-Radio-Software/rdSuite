@@ -33,7 +33,7 @@ Ham radio software developed by Oliver Bross, OM0RX. Downloads are on the [Relea
 | **rdLog** | Logbook: contesting with Cabrillo, DX cluster, awards, Wavelog sync, station control | [3.0.6](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.6) | [3.0.6](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.6) | [3.0.6](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.6) |
 | **rdNexus** | All-mode operations centre (free, GPL, [source](https://github.com/Red-Dingo-Ham-Radio-Software/om0rx-rdNexus)) | [2.0.1](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.1) | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.0) | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.0) |
 | **rdSkimmer** | Neural CW skimmer for FlexRadio, TCI radios, receive-only SDRs and radios on USB | [2.1.4](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.1.4) | [2.1.1](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.1.1) | [2.1.1](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.1.1) |
-| **rdAgent** | Remote station agent built for a FLEX-8400 with an Elecraft KPA500 and KAT500 | [3.12.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.12.0) | [3.12.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.12.0) | [3.12.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.12.0) |
+| **rdAgent** | Station agent for an Elecraft KPA500 and KAT500 with FLEX, SunSDR or COM-port radios | [3.14.1](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.14.1) | [3.12.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.12.0) | [3.12.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.12.0) |
 | **rdRemote** | Remote station software: a FlexRadio or TCI radio in the browser, for a club or your own station (30-day free trial, then a licence you buy once) | [1.3.1](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdRemote-1.3.1) | – | – |
 
 **Mac companions for RUMlog users.** rdCat, rdCluster and rdBridge grew up around RUMlogNG on the Mac. They stay available and receive fixes; new features go into rdLog.
@@ -68,10 +68,11 @@ Download `rdSkimmer-<version>-setup.exe` from the [2.1.4 release](https://github
 
 ## rdAgent (Windows, macOS, Linux)
 
-**rdAgent by OM0RX** is the remote station agent for a FlexRadio FLEX-8400 with an Elecraft KPA500 amplifier and KAT500 tuner. It runs on the computer beside the radio (Windows, macOS or Linux) and is the only program that talks to the radio, the amplifier and the tuner. rdCat, rdLog and other rdSuite clients reach it privately over Tailscale, wherever you are.
+**rdAgent by OM0RX** is the station agent for an Elecraft KPA500 amplifier and KAT500 tuner. It keeps both on the band of your radio: a FlexRadio, a SunSDR (KAT500 only) or, from 3.14, any mix of these and other radios on a COM port. It runs on the computer beside the radio (Windows, macOS or Linux). With a FlexRadio, rdCat, rdLog and other rdSuite clients reach the station privately over Tailscale, wherever you are. Tested with a FLEX-8400, a SunSDR2 DX and an RGO One.
 
 ![rdAgent station monitor](screenshots/rdAgent/station-monitor.png)
 
+- **Any mix of radios (Windows, 3.14):** add your radios in **Settings → Radio**, each with its own connection, band and power table and commissioning, and change radio with one click on the main screen. The KPA500 and KAT500 follow one radio at a time. Radios on a COM port are only read, never keyed, through the `rigctld` of an installed rdLog, WSJT-X or Hamlib.
 - **One owner for the station:** rdAgent holds the FLEX TCP connection and the KPA500 and KAT500 serial ports. Clients send commands to rdAgent and never talk to the hardware directly.
 - **Safety first:** before keying, rdAgent confirms receive, aligns the KPA500 and KAT500 with the band, checks the antenna route and drive, and verifies every readback. Any mismatch keeps the amplifier in standby. A remote PTT is released automatically after a time limit. On start-up and shutdown the radio is set to receive and the KPA500 to standby. Transmit stays locked until you commission the station.
 - **Band follow:** when you change band on the radio, the KPA500 band, the KAT500 antenna and the FLEX antenna follow. Drive levels come from a per-band table for amplifier, barefoot and digital operation.
@@ -90,13 +91,13 @@ Download `rdSkimmer-<version>-setup.exe` from the [2.1.4 release](https://github
 
 ![Settings: SmartSDR panels](screenshots/rdAgent/settings-smartsdr-panels.png)
 
-| Settings: radio and GUI station | Settings: antennas and drive per band |
+| Settings: radios | Settings: antennas and drive per band |
 |---|---|
 | ![Radio settings](screenshots/rdAgent/settings-radio.png) | ![Band settings](screenshots/rdAgent/settings-bands.png) |
 | **Settings: local API and token** | **Every keying action is confirmed** |
 | ![Connection settings](screenshots/rdAgent/settings-connection.png) | ![Operate confirmation](screenshots/rdAgent/operate-confirm.png) |
 
-Download `rdAgent-<version>-windows-x64-setup.exe` from the [rdAgent release](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.12.0) and run it. No administrator rights, Python or .NET are needed. Then open **rdAgent** from the Start menu, choose **Agent → Settings…** and enter the FLEX address, your GUI station, the KPA500 and KAT500 ports and the antennas and drive per band. The installer replaces an earlier source-based rdAgent or OM0RX-xAgent and keeps its configuration.
+Download `rdAgent-<version>-windows-x64-setup.exe` from the [3.14.1 release](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.14.1) and run it. No administrator rights, Python or .NET are needed. Then open **rdAgent** from the Start menu, choose **Agent → Settings…** and enter your radio (for a FLEX its address and GUI station), the KPA500 and KAT500 ports and the antennas and drive per band. The installer replaces an earlier source-based rdAgent or OM0RX-xAgent and keeps its configuration.
 
 **macOS and Linux:** download the package for your computer from the [3.12.0 release](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.12.0): `macos-arm64` (Apple silicon) or `macos-x86_64` (Intel) for macOS 11 or later, `linux-x86_64` or `linux-arm64` (Raspberry Pi 4/5) for Linux with systemd. Unpack it and run `./install.sh` as the user who will run rdAgent; no administrator rights or Python are needed. rdAgent runs as a background service and its station monitor is a web page, the console, at http://127.0.0.1:8840/console. Set the FLEX address and the KPA500 and KAT500 ports as described in `docs/USER_GUIDE.md` in the package. The macOS packages are signed and notarized. Run only one rdAgent per station.
 
