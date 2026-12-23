@@ -63,7 +63,7 @@ Every release carries `SHA256SUMS` and `PROVENANCE.json` (the source commit of e
 - **Single-signal scope** with a classic decoder and AFC, DX alerts for a watch list, and Kenwood CAT so an amplifier can follow the band.
 - **N1MM+ spectrum**, IQ recording and playback of recordings.
 
-Download `rdSkimmer-<version>-setup.exe` from the [latest release](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/latest) and run it. No administrator rights are needed. It replaces an earlier OM0RX-xSkimmer and keeps its settings. On a Mac (Apple Silicon) or Linux PC (x64 or arm64), download the dmg, tarball or AppImage from the [2.1.0 release](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.1.0); its notes explain how to install them.
+Download `rdSkimmer-<version>-setup.exe` from the [2.1.4 release](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.1.4) and run it. No administrator rights are needed. It replaces an earlier OM0RX-xSkimmer and keeps its settings. On a Mac (Apple Silicon) or Linux PC (x64 or arm64), download the dmg, tarball or AppImage from the [2.1.0 release](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.1.0); its notes explain how to install them.
 
 ## rdAgent (Windows, macOS, Linux)
 
