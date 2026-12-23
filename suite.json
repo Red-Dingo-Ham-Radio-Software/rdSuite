@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:27:09Z",
+  "updated": "2026-12-23T17:10:09Z",
   "site": "https://rdsuite.om0rx.com",
   "apps": [
     {
@@ -19,6 +19,40 @@
       "installer_format": "nsis",
       "registration": true,
       "releases": [
+        {
+          "version": "3.0.16",
+          "tag": "rdLog-3.0.16",
+          "date": "2026-12-23T17:10:09Z",
+          "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.16",
+          "source_commit": "6513edfa202ef822798119896cbd315b5fa45e07",
+          "source_commits": {
+            "windows": "6513edfa202ef822798119896cbd315b5fa45e07"
+          },
+          "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.16/SHA256SUMS",
+          "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.16/PROVENANCE.json",
+          "downloads": [
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "format": "nsis",
+              "variant": "all-users",
+              "file": "rdLog-3.0.16-windows-x86_64-all-users-setup.exe",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.16/rdLog-3.0.16-windows-x86_64-all-users-setup.exe",
+              "sha256": "49af6ca2407410d60b0cf4e3f480a08017fe2a95179dfaddaec1df9e35c0561e",
+              "size": 54469215
+            },
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "format": "nsis",
+              "variant": "current-user",
+              "file": "rdLog-3.0.16-windows-x86_64-current-user-setup.exe",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.16/rdLog-3.0.16-windows-x86_64-current-user-setup.exe",
+              "sha256": "f7c66f1ecc1e96e6ae7fcbd9939edb9574136a13ccb51e150c434212ba39df54",
+              "size": 54466371
+            }
+          ]
+        },
         {
           "version": "3.0.6",
           "tag": "rdLog-3.0.6",
