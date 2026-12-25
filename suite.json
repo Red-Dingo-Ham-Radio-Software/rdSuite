@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:10:09Z",
+  "updated": "2026-12-25T18:38:54Z",
   "site": "https://rdsuite.om0rx.com",
   "apps": [
     {
@@ -727,6 +727,29 @@
       "installer_format": "inno",
       "registration": true,
       "releases": [
+        {
+          "version": "3.15.0",
+          "tag": "rdAgent-3.15.0",
+          "date": "2026-12-25T18:38:54Z",
+          "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.15.0",
+          "source_commit": "0eff9394e5fb80eb33d8a6890581e459661a481b",
+          "source_commits": {
+            "windows": "0eff9394e5fb80eb33d8a6890581e459661a481b"
+          },
+          "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdAgent-3.15.0/SHA256SUMS",
+          "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdAgent-3.15.0/PROVENANCE.json",
+          "downloads": [
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "format": "inno",
+              "file": "rdAgent-3.15.0-windows-x64-setup.exe",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdAgent-3.15.0/rdAgent-3.15.0-windows-x64-setup.exe",
+              "sha256": "6597b20720b629b6ae0f0842b9dbc6e331f6a2f5382fb61fd699ae4dd6a5a382",
+              "size": 78786552
+            }
+          ]
+        },
         {
           "version": "3.14.3",
           "tag": "rdAgent-3.14.3",
