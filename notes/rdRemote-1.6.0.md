@@ -4,6 +4,16 @@ rdRemote is remote station software: a small gateway runs on the shack PC next t
 
 This version follows 1.5.1; 1.5.2 was not published, and everything planned for it is included here.
 
+**New: more room, especially on a tablet**
+- Move the line between the panadapter and the waterfall: drag the small grip under the panadapter, or the frequency scale, up or down. A double tap resets it. Each device keeps its own position, separately for upright and sideways.
+- Full interface with the eSDR controls: the filters, AGC and RF gain share the row with the zoom buttons, which frees two rows. The macro strip closes up to stay on one line.
+
+**New: a less hollow tablet microphone**
+- The transmit equaliser has a **Room echo** slider that turns down the sound of the room behind your voice, and a preset **Tablet, less hollow** that uses it. Both are off until you choose them. Record and compare in **Test my audio & EQ**, which does not transmit.
+
+**Improved: a keyboard attached to a tablet**
+- After the first key you type, rdRemote's on-screen keyboard stays away on that device, also after a reload. The ⌨ button in the corner brings it back.
+
 **New: choose the sound output** (Chrome and Edge)
 - **My audio → Sound output** plays the radio in your headset while everything else on the computer stays on the speakers. Sidetones, audio cues and your transmit monitor follow it. When the device is unplugged, the sound goes on at the computer's default output, and returns when it is back.
 
@@ -27,6 +37,6 @@ If you come from 1.4.1 or older, read [what is new in 1.5.1](https://github.com/
 
 **After updating:** check the admin dashboard, listen from a computer and a phone, and key once into a dummy load at low power.
 
-SHA-256: `fef1ecdfd50f489755a83247880903aced754c618171920d7b274f73ce07e2cc`
+SHA-256: `2930de38147e64e9a49897481a10cf70b9f4b0df52b54364c67ada83ea41f7a0`
 
 User guide: https://rdsuite.om0rx.com/rdremote/guide · Support: oliver@om0rx.com · https://rdsuite.om0rx.com
