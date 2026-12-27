@@ -1130,7 +1130,7 @@
         "windows"
       ],
       "page": "https://rdsuite.om0rx.com/rdremote",
-      "source_repository": "oliverbross/Red-Dingo-Remote-Web-Station",
+      "source_repository": "oliverbross/rdRemote",
       "installer_format": "inno",
       "registration": true,
       "releases": [
