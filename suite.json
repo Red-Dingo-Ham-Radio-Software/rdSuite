@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-27T20:13:01Z",
+  "updated": "2026-12-27T20:54:03Z",
   "site": "https://rdsuite.om0rx.com",
   "apps": [
     {
@@ -441,6 +441,29 @@
       "installer_format": "inno",
       "registration": true,
       "releases": [
+        {
+          "version": "2.1.6",
+          "tag": "rdSkimmer-2.1.6",
+          "date": "2026-12-27T20:54:03Z",
+          "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.1.6",
+          "source_commit": "8c661384137c075448cb3762aab808c845f2e704",
+          "source_commits": {
+            "windows": "8c661384137c075448cb3762aab808c845f2e704"
+          },
+          "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.1.6/SHA256SUMS",
+          "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.1.6/PROVENANCE.json",
+          "downloads": [
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "format": "inno",
+              "file": "rdSkimmer-2.1.6-setup.exe",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.1.6/rdSkimmer-2.1.6-setup.exe",
+              "sha256": "947047db58707b4d90d9111900c738e80dc6cebf0c5fee1e0d7509a97ee6e14e",
+              "size": 57410754
+            }
+          ]
+        },
         {
           "version": "2.1.5",
           "tag": "rdSkimmer-2.1.5",
