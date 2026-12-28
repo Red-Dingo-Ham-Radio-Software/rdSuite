@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-28T18:15:17Z",
+  "updated": "2026-12-28T23:39:35Z",
   "site": "https://rdsuite.om0rx.com",
   "apps": [
     {
@@ -22,15 +22,36 @@
         {
           "version": "3.0.22",
           "tag": "rdLog-3.0.22",
-          "date": "2026-12-28T14:18:01Z",
+          "date": "2026-12-28T23:39:35Z",
           "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.22",
           "source_commit": "f3d2d87424301270390392f77b8ac616e62479e8",
           "source_commits": {
+            "windows": "f3d2d87424301270390392f77b8ac616e62479e8",
             "macos": "f3d2d87424301270390392f77b8ac616e62479e8"
           },
           "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.22/SHA256SUMS",
           "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.22/PROVENANCE.json",
           "downloads": [
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "format": "nsis",
+              "variant": "all-users",
+              "file": "rdLog-3.0.22-windows-x86_64-all-users-setup.exe",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.22/rdLog-3.0.22-windows-x86_64-all-users-setup.exe",
+              "sha256": "251d0b8aa7ffd6967f74ab50c727fe6ad3aceacacc52c523936db6e6327a7f74",
+              "size": 55204793
+            },
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "format": "nsis",
+              "variant": "current-user",
+              "file": "rdLog-3.0.22-windows-x86_64-current-user-setup.exe",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.22/rdLog-3.0.22-windows-x86_64-current-user-setup.exe",
+              "sha256": "e7122387ebff272c59fa09008964ad6276f05e6c4f5c69b5f7fe5f2348900e09",
+              "size": 55229282
+            },
             {
               "platform": "macos",
               "arch": "arm64",
