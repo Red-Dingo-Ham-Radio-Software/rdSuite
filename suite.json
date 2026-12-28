@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-28T14:51:58Z",
+  "updated": "2026-12-28T18:15:17Z",
   "site": "https://rdsuite.om0rx.com",
   "apps": [
     {
@@ -594,6 +594,39 @@
               "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.2.1/rdSkimmer-2.2.1-setup.exe",
               "sha256": "7dcfdf2db9b9e0e62ed41b6724c69fe97c329655c085692d1fc40b13485328a2",
               "size": 57472072
+            }
+          ]
+        },
+        {
+          "version": "2.1.10",
+          "tag": "rdSkimmer-2.1.10",
+          "date": "2026-12-28T18:15:17Z",
+          "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.1.10",
+          "source_commit": "b3c46b43b9e851856137a2a0bc6d29895661105b",
+          "source_commits": {
+            "macos": "b3c46b43b9e851856137a2a0bc6d29895661105b"
+          },
+          "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.1.10/SHA256SUMS",
+          "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.1.10/PROVENANCE.json",
+          "downloads": [
+            {
+              "platform": "macos",
+              "arch": "arm64",
+              "format": "dmg",
+              "file": "rdSkimmer-2.1.10-macOS-arm64.dmg",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.1.10/rdSkimmer-2.1.10-macOS-arm64.dmg",
+              "sha256": "c269ac538f8258639f504ad91039b3bafd27e95dbe0fa081d1ae88f534766ae4",
+              "size": 74182505
+            },
+            {
+              "platform": "macos",
+              "arch": "arm64",
+              "format": "tar.gz",
+              "variant": "cli",
+              "file": "rdskimmer-cli-2.1.10-macOS-arm64.tar.gz",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.1.10/rdskimmer-cli-2.1.10-macOS-arm64.tar.gz",
+              "sha256": "996f398bd045cdb61d690daea29c3cb1d3b2f06cf6ce8a76aeff59d4b06aa6e6",
+              "size": 49477145
             }
           ]
         },
