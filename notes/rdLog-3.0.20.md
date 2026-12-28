@@ -4,7 +4,7 @@ rdLog by OM0RX is a logbook for radio amateurs: logging, DX cluster, awards, con
 
 This release corrects Wavelog sync and ADIF import. It follows 3.0.18; 3.0.19 was not released.
 
-> **Before your first Wavelog sync:** if you imported an ADIF file into rdLog, please wait for the next version before you sync that logbook, and leave automatic sync off. In one report the first sync added several hundred extra contacts to Wavelog. In our tests this happens when the file also holds contacts of another Wavelog station location, or when times or modes differ from those in Wavelog. Syncing into a new, empty rdLog logbook added and deleted nothing in Wavelog in our tests. Make a backup in both programs first.
+> **Before your first Wavelog sync:** if you imported an ADIF file into rdLog, do not sync that logbook with this version, and leave automatic sync off. On the Mac, use [3.0.22](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.22), which asks first. On Windows, please wait for the next version. In one report the first sync added several hundred extra contacts to Wavelog. In our tests this happens when the file also holds contacts of another Wavelog station location, or when times or modes differ from those in Wavelog. Syncing into a new, empty rdLog logbook added and deleted nothing in Wavelog in our tests. Make a backup in both programs first.
 
 **Wavelog sync**
 
