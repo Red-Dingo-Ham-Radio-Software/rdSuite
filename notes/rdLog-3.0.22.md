@@ -1,0 +1,46 @@
+**rdLog 3.0.22 for macOS** (Apple Silicon, macOS 14 or later). Windows stays at [3.0.20](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.20) and Linux at [3.0.6](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.6) until their packages are ready.
+
+rdLog by OM0RX is a logbook for radio amateurs: logging, DX cluster, awards, contests, Wavelog sync, and radio, rotator and CW control. It is part of rdSuite, ham radio software developed by Oliver OM0RX.
+
+This release makes the first Wavelog sync safe for a logbook filled from an ADIF file. It follows 3.0.20; 3.0.21 was not released.
+
+> **Before your first Wavelog sync:** make a backup in both programs, and read the question in Settings → Sync before you choose Send or Delete.
+
+**What went wrong before**
+
+rdLog syncs with one Wavelog station location. If the ADIF file also held contacts of your other locations, rdLog 3.0.20 and earlier added those to that one location a second time, up to 500 in each sync.
+
+**Wavelog sync now asks first**
+
+- Before the first sync of a logbook sends anything, and whenever more than 20 new contacts would be sent, rdLog shows how many, with a few examples, and waits for your answer. Automatic sync waits too.
+- rdLog looks for each new contact in all your station locations (same call and band, within 90 seconds). What Wavelog seems to have already is listed separately and never sent without your answer.
+- It also asks before it deletes more than 20 contacts, in Wavelog or in rdLog. Before, it could delete up to 2% of the logbook in rdLog without asking.
+- **Keep only here** leaves contacts in rdLog and does not send them. You can ask for the question again later.
+- ADIF files whose times have no seconds: the first sync recognises the contacts Wavelog already has instead of adding them again.
+
+The question is in **Settings → Sync**, under **Waiting for your answer**. There is no message outside Settings yet: if a sync sends nothing, look there.
+
+**If an earlier version added contacts twice**
+
+1. Make a backup in both programs. In Wavelog, delete the second copies from the station location that rdLog syncs with.
+2. Install 3.0.22, open Settings → Sync and start a sync. Nothing is sent or deleted yet.
+3. At "Wavelog no longer has … contacts that are here", choose **Keep only here**. Do not choose Delete: rdLog has each contact only once, so that would remove its only copy.
+4. At "… contacts seem to be in Wavelog already", choose **Keep only here** too.
+5. Sync again: nothing is sent, and every contact is still in rdLog.
+
+rdLog does not remove second copies in Wavelog by itself. It syncs with one station location; contacts of the others stay in rdLog and are not kept in step with Wavelog.
+
+**Good to know**
+
+- Checked with the sync code of this version against a test Wavelog 3.2.6 with made-up contacts, among them 7,060 contacts in two station locations: 3.0.20 added 500, 3.0.22 none. The steps above were checked in the same way.
+- **Not tested yet:** a sync started from the finished app itself with a real Wavelog. The finished app was checked for starting, importing and opening a logbook of 3.0.20.
+- Nothing was changed in radio control, transmitting, CW, the cluster or contests. This version was not tested with a real radio, amplifier or rotator, so please check PTT and Stop on your station first.
+
+**Install on macOS:** quit rdLog, download `rdLog-3.0.22-macOS-arm64.dmg` below, open it and drag rdLog to Applications, replacing the older version. Your logbook, settings and registration stay as they are. The app is signed and notarized by Apple.
+
+SHA-256:
+- `rdLog-3.0.22-macOS-arm64.dmg`: `4289a893774d5bf95341dd553f92bde6291d83317301aa57cb182f68690ca86e`
+
+The unchanged source archives of the bundled Hamlib helpers (`hamlib-4.7.2.tar.gz`, GPL/LGPL) and libusb (`libusb-1.0.30.tar.bz2`, LGPL) are attached to this release, as their licences require.
+
+Support: oliver@om0rx.com · https://rdsuite.om0rx.com

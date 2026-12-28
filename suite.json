@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-28T12:21:08Z",
+  "updated": "2026-12-28T14:18:01Z",
   "site": "https://rdsuite.om0rx.com",
   "apps": [
     {
@@ -19,6 +19,29 @@
       "installer_format": "nsis",
       "registration": true,
       "releases": [
+        {
+          "version": "3.0.22",
+          "tag": "rdLog-3.0.22",
+          "date": "2026-12-28T14:18:01Z",
+          "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.22",
+          "source_commit": "f3d2d87424301270390392f77b8ac616e62479e8",
+          "source_commits": {
+            "macos": "f3d2d87424301270390392f77b8ac616e62479e8"
+          },
+          "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.22/SHA256SUMS",
+          "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.22/PROVENANCE.json",
+          "downloads": [
+            {
+              "platform": "macos",
+              "arch": "arm64",
+              "format": "dmg",
+              "file": "rdLog-3.0.22-macOS-arm64.dmg",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.22/rdLog-3.0.22-macOS-arm64.dmg",
+              "sha256": "4289a893774d5bf95341dd553f92bde6291d83317301aa57cb182f68690ca86e",
+              "size": 40324342
+            }
+          ]
+        },
         {
           "version": "3.0.20",
           "tag": "rdLog-3.0.20",
