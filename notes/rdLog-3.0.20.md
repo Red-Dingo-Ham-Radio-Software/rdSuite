@@ -1,4 +1,4 @@
-**rdLog 3.0.20 for macOS** (Apple Silicon, macOS 14 or later). For now this version is for the Mac only. Windows stays at [3.0.18](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.18) and Linux at [3.0.6](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.6) until their packages are ready.
+**rdLog 3.0.20 for Windows** (x64, Windows 10 or 11) and **macOS** (Apple Silicon, macOS 14 or later). Linux stays at [3.0.6](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.6) until its packages are ready.
 
 rdLog by OM0RX is a logbook for radio amateurs: logging, DX cluster, awards, contests, Wavelog sync, and radio, rotator and CW control. It is part of rdSuite, ham radio software developed by Oliver OM0RX.
 
@@ -20,12 +20,21 @@ This release corrects Wavelog sync and ADIF import. It follows 3.0.18; 3.0.19 wa
 
 **Good to know**
 
-- Checked against a test Wavelog 3.2.6 with made-up contacts: first sync, second sync without duplicates, a new contact in each direction, and an edited comment.
+- Checked on the Mac against a test Wavelog 3.2.6 with made-up contacts: first sync, second sync without duplicates, a new contact in each direction, and an edited comment. On Windows the sync was checked against a simulated Wavelog, and the import with the finished program's own import component.
+- 3.0.20 passed our automatic tests on Windows and macOS.
 - Nothing was changed in radio control, transmitting, CW or contests since 3.0.18. This version was not tested with a real radio, amplifier or rotator, so please check PTT and Stop on your station first.
+
+**Install on Windows:** quit rdLog, then download one of the two installers below and run it. Your logbook, settings and registration stay as they are.
+- `rdLog-3.0.20-windows-x86_64-current-user-setup.exe` installs for your Windows account only, in `%LOCALAPPDATA%\rdLog`. No administrator rights are needed. Choose this one if you are unsure.
+- `rdLog-3.0.20-windows-x86_64-all-users-setup.exe` installs for everyone on the PC, in `%ProgramFiles%\rdLog`, and asks for administrator rights.
+
+The installers are not code-signed, so Windows SmartScreen may warn on first run: choose **More info → Run anyway**. Microsoft Edge WebView2 is installed automatically if it is missing.
 
 **Install on macOS:** quit rdLog, download `rdLog-3.0.20-macOS-arm64.dmg` below, open it and drag rdLog to Applications, replacing the older version. Your logbook, settings and registration stay as they are. The app is signed and notarized by Apple.
 
 SHA-256:
+- `rdLog-3.0.20-windows-x86_64-current-user-setup.exe`: `782d8ac46bf490e351054c61b5b360d6adf26e161b7abccd50c494f653eb20bd`
+- `rdLog-3.0.20-windows-x86_64-all-users-setup.exe`: `00e8400feed71b2340a0c989fe855a75b891cd6f94f9398369eb725427bab708`
 - `rdLog-3.0.20-macOS-arm64.dmg`: `033f338ee59037c908edb35512b07acf10e884754b38e82a69ee80ef6c4e924a`
 
 The unchanged source archives of the bundled Hamlib helpers (`hamlib-4.7.2.tar.gz`, GPL/LGPL) and libusb (`libusb-1.0.30.tar.bz2`, LGPL) are attached to this release, as their licences require.

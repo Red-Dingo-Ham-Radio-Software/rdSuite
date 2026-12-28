@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-28T06:36:21Z",
+  "updated": "2026-12-28T10:57:47Z",
   "site": "https://rdsuite.om0rx.com",
   "apps": [
     {
@@ -26,11 +26,32 @@
           "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.20",
           "source_commit": "ec67a59243a09655caea4b8d81dbee067169ab45",
           "source_commits": {
+            "windows": "ec67a59243a09655caea4b8d81dbee067169ab45",
             "macos": "ec67a59243a09655caea4b8d81dbee067169ab45"
           },
           "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.20/SHA256SUMS",
           "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.20/PROVENANCE.json",
           "downloads": [
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "format": "nsis",
+              "variant": "all-users",
+              "file": "rdLog-3.0.20-windows-x86_64-all-users-setup.exe",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.20/rdLog-3.0.20-windows-x86_64-all-users-setup.exe",
+              "sha256": "00e8400feed71b2340a0c989fe855a75b891cd6f94f9398369eb725427bab708",
+              "size": 55137768
+            },
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "format": "nsis",
+              "variant": "current-user",
+              "file": "rdLog-3.0.20-windows-x86_64-current-user-setup.exe",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.20/rdLog-3.0.20-windows-x86_64-current-user-setup.exe",
+              "sha256": "782d8ac46bf490e351054c61b5b360d6adf26e161b7abccd50c494f653eb20bd",
+              "size": 55154633
+            },
             {
               "platform": "macos",
               "arch": "arm64",
