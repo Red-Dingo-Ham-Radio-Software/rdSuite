@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-28T14:18:01Z",
+  "updated": "2026-12-28T14:51:58Z",
   "site": "https://rdsuite.om0rx.com",
   "apps": [
     {
@@ -594,6 +594,39 @@
               "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.2.1/rdSkimmer-2.2.1-setup.exe",
               "sha256": "7dcfdf2db9b9e0e62ed41b6724c69fe97c329655c085692d1fc40b13485328a2",
               "size": 57472072
+            }
+          ]
+        },
+        {
+          "version": "2.1.9",
+          "tag": "rdSkimmer-2.1.9",
+          "date": "2026-12-28T14:51:58Z",
+          "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.1.9",
+          "source_commit": "1150106f539bf4da8f719f68cbd7464bbe32eb95",
+          "source_commits": {
+            "macos": "1150106f539bf4da8f719f68cbd7464bbe32eb95"
+          },
+          "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.1.9/SHA256SUMS",
+          "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.1.9/PROVENANCE.json",
+          "downloads": [
+            {
+              "platform": "macos",
+              "arch": "arm64",
+              "format": "dmg",
+              "file": "rdSkimmer-2.1.9-macOS-arm64.dmg",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.1.9/rdSkimmer-2.1.9-macOS-arm64.dmg",
+              "sha256": "1eae264600ea30485429b9b4375156f3de0b45ddb6da5a6ce56d6ea2c1a36e7c",
+              "size": 73239361
+            },
+            {
+              "platform": "macos",
+              "arch": "arm64",
+              "format": "tar.gz",
+              "variant": "cli",
+              "file": "rdskimmer-cli-2.1.9-macOS-arm64.tar.gz",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdSkimmer-2.1.9/rdskimmer-cli-2.1.9-macOS-arm64.tar.gz",
+              "sha256": "c977679388f4fee8545720f621762311deee91e8de0c1ce47c640cb9ea1f1f25",
+              "size": 49477058
             }
           ]
         },
