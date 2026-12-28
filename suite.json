@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-28T23:39:35Z",
+  "updated": "2026-12-28T23:42:22Z",
   "site": "https://rdsuite.om0rx.com",
   "apps": [
     {
@@ -1377,6 +1377,29 @@
       "installer_format": "inno",
       "registration": true,
       "releases": [
+        {
+          "version": "1.7.0",
+          "tag": "rdRemote-1.7.0",
+          "date": "2026-12-28T23:42:22Z",
+          "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdRemote-1.7.0",
+          "source_commit": "4706fb101d9079d41f24cfd1fe119e7021509642",
+          "source_commits": {
+            "windows": "4706fb101d9079d41f24cfd1fe119e7021509642"
+          },
+          "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdRemote-1.7.0/SHA256SUMS",
+          "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdRemote-1.7.0/PROVENANCE.json",
+          "downloads": [
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "format": "inno",
+              "file": "rdRemote-1.7.0-windows-x64-setup.exe",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdRemote-1.7.0/rdRemote-1.7.0-windows-x64-setup.exe",
+              "sha256": "1c405c1fa3aafaf5b442e61ae6be1511e69b39f51bcad2937aa8e0e7fcbb371b",
+              "size": 37314305
+            }
+          ]
+        },
         {
           "version": "1.6.0",
           "tag": "rdRemote-1.6.0",
