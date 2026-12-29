@@ -32,8 +32,8 @@ rdLog does not remove second copies in Wavelog by itself. It syncs with one stat
 
 **Good to know**
 
-- Checked with the sync code of this version against a test Wavelog 3.2.6 with made-up contacts, among them 7,060 contacts in two station locations: 3.0.20 added 500, 3.0.22 none. The steps above were checked in the same way. Both checks were made on macOS and on Windows.
-- **Not tested yet:** a sync started from the finished app itself with a real Wavelog. The finished app was checked on both systems for starting, importing and opening a logbook of 3.0.20. On Windows the installers themselves were not run.
+- Checked with the sync code of this version against a test Wavelog 3.2.6 with made-up contacts, among them 7,060 contacts in two station locations: 3.0.20 added 500, 3.0.22 none. The steps above were checked in the same way. Both checks were made on macOS and on Windows; for Linux see below.
+- **Not tested yet:** a sync started from the finished app itself with a real Wavelog. The finished app was checked on Windows and the Mac for starting, importing and opening a logbook of 3.0.20. On Windows the installers themselves were not run.
 - Nothing was changed in radio control, transmitting, CW, the cluster or contests. This version was not tested with a real radio, amplifier or rotator, so please check PTT and Stop on your station first.
 
 **On Linux**
@@ -41,6 +41,8 @@ rdLog does not remove second copies in Wavelog by itself. It syncs with one stat
 - This is the first Linux version since 3.0.6, so it also has what came with 3.0.18 and 3.0.20 for the logbook, sync, ADIF import, cluster and contests.
 - rdLog on Linux controls a radio and a rotator through Hamlib and sends CW through a WinKeyer. It has no direct FlexRadio, TCI or rdAgent connection, no WSJT-X, rdNexus or fldigi connection, no FTP backup, no desk PTT or voice memories in normal logging, and no receive or contest audio recording. That was the same in 3.0.6.
 - The Linux packages are built from commit `ff999eab1953a5756660555f23f76004471b1870`. It is the source of the Windows and Mac version (`f3d2d874`) with corrected import lines in two files, without which it does not compile on Linux. Nothing else differs.
+- Tested on Ubuntu 24.04 (x86-64): installing, starting on X11 and Wayland, the archive without installing, and uninstalling, which keeps the logbook. A logbook of 3.0.6 with 7,060 made-up contacts opened with every contact and field the same, after an automatic backup. With two station locations in a test Wavelog 3.2.6, 3.0.6 sent 500 copies; 3.0.22 sent and deleted nothing, asked first, and after **Keep only here** three more syncs sent and deleted nothing.
+- Not tested on Linux: answering the sync question with the mouse, a real radio, rotator or keyer (the bundled Hamlib was tried only with its simulated radio, outside rdLog), Wavelog Online, and other distributions.
 
 **Install on Windows:** quit rdLog, then download one of the two installers below and run it. Your logbook, settings and registration stay as they are.
 - `rdLog-3.0.22-windows-x86_64-current-user-setup.exe` installs for your Windows account only, in `%LOCALAPPDATA%\rdLog`. No administrator rights are needed. Choose this one if you are unsure.
