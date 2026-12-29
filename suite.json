@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T00:38:37Z",
+  "updated": "2026-12-29T10:21:13Z",
   "site": "https://rdsuite.om0rx.com",
   "apps": [
     {
@@ -497,6 +497,29 @@
       "installer_format": "nsis",
       "registration": false,
       "releases": [
+        {
+          "version": "2.0.3",
+          "tag": "rdNexus-2.0.3",
+          "date": "2026-12-29T10:21:13Z",
+          "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.3",
+          "source_commit": "6b931017b3023e6a67977f1e6866aeef0ee4892f",
+          "source_commits": {
+            "windows": "6b931017b3023e6a67977f1e6866aeef0ee4892f"
+          },
+          "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdNexus-2.0.3/SHA256SUMS",
+          "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdNexus-2.0.3/PROVENANCE.json",
+          "downloads": [
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "format": "nsis",
+              "file": "rdNexus_2.0.3_x64-setup.exe",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdNexus-2.0.3/rdNexus_2.0.3_x64-setup.exe",
+              "sha256": "b37282b273836efd99b2254d8d39751b381c13c5ffc69fb2f6fc8f48e4b293d3",
+              "size": 357798499
+            }
+          ]
+        },
         {
           "version": "2.0.2",
           "tag": "rdNexus-2.0.2",
