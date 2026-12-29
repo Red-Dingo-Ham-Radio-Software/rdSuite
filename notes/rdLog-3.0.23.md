@@ -32,7 +32,7 @@ This release corrects Auto CQ and the repeated serial number in contests, and th
 
 - **Shift+F1 transmits at once and repeats.** Try it on a dummy load first and check that Esc stops it on your station.
 - Auto CQ and the repeated number were tested on a real radio by one user, with a test version on the Mac: a FlexRadio with its internal keyer, with the power at 0 watts. They were not tested with output power, or with any other radio or keyer.
-- On Windows, Auto CQ was tested only with a simulated keyer, and the installers themselves were not run.
+- On Windows, Auto CQ was tested only with a simulated keyer. Not tested on Windows: running the installers, installing over 3.0.22, a sync started from the finished app, and a real radio.
 - Nothing was changed in how your contacts are stored, or in Wavelog sync, the cluster and awards.
 - Before your first Wavelog sync, make a backup in both programs. The notes of [3.0.22](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.22) explain the question rdLog asks.
 
@@ -41,8 +41,8 @@ This release corrects Auto CQ and the repeated serial number in contests, and th
 - The Shortcuts box opens whole here too; in a small window its list scrolls to the last line.
 - Auto CQ with Shift+F1 and the repeated serial number are in the Linux version as well. rdLog on Linux sends CW through a WinKeyer only, so Auto CQ needs a connected WinKeyer.
 - rdLog on Linux controls a radio and a rotator through Hamlib. It has no direct FlexRadio, TCI or rdAgent connection, no WSJT-X, rdNexus or fldigi connection, no FTP backup, no desk PTT or voice memories in normal logging, and no receive or contest audio recording. That was the same in 3.0.22.
-- Tested on Linux (x86-64): installing, starting, updating from 3.0.6 and from 3.0.22 with 7,060 made-up contacts, all unchanged afterwards, the quick search, a sync with two station locations in a test Wavelog, and uninstalling. The repeated serial number was tested with the contest engine's automatic tests.
-- **Not tested on Linux:** Auto CQ and the repeated number with a real WinKeyer, and a real radio or rotator.
+- Tested on Ubuntu 24.04 (x86-64): installing, starting, updating from 3.0.6 and from 3.0.22 with 7,060 made-up contacts, all unchanged afterwards, the quick search, a sync with two station locations in a test Wavelog, and uninstalling. The repeated serial number was tested with the contest engine's automatic tests.
+- **Not tested on Linux:** Auto CQ and the repeated number with a real WinKeyer, a real radio or rotator, and other distributions.
 
 **Install on Windows:** quit rdLog, then download one of the two installers below and run it. Your logbook, settings and registration stay as they are.
 - `rdLog-3.0.23-windows-x86_64-current-user-setup.exe` installs for your Windows account only, in `%LOCALAPPDATA%\rdLog`. No administrator rights are needed. Choose this one if you are unsure.
