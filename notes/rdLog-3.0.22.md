@@ -1,4 +1,4 @@
-**rdLog 3.0.22 for Windows** (x64, Windows 10 or 11) and **macOS** (Apple Silicon, macOS 14 or later). Linux stays at [3.0.6](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.6) until its packages are ready.
+**rdLog 3.0.22 for Windows** (x64, Windows 10 or 11), **macOS** (Apple Silicon, macOS 14 or later) and **Linux** (x86-64, Ubuntu 24.04 or compatible).
 
 rdLog by OM0RX is a logbook for radio amateurs: logging, DX cluster, awards, contests, Wavelog sync, and radio, rotator and CW control. It is part of rdSuite, ham radio software developed by Oliver OM0RX.
 
@@ -36,6 +36,12 @@ rdLog does not remove second copies in Wavelog by itself. It syncs with one stat
 - **Not tested yet:** a sync started from the finished app itself with a real Wavelog. The finished app was checked on both systems for starting, importing and opening a logbook of 3.0.20. On Windows the installers themselves were not run.
 - Nothing was changed in radio control, transmitting, CW, the cluster or contests. This version was not tested with a real radio, amplifier or rotator, so please check PTT and Stop on your station first.
 
+**On Linux**
+
+- This is the first Linux version since 3.0.6, so it also has what came with 3.0.18 and 3.0.20 for the logbook, sync, ADIF import, cluster and contests.
+- rdLog on Linux controls a radio and a rotator through Hamlib and sends CW through a WinKeyer. It has no direct FlexRadio, TCI or rdAgent connection, no WSJT-X, rdNexus or fldigi connection, no FTP backup, no desk PTT or voice memories in normal logging, and no receive or contest audio recording. That was the same in 3.0.6.
+- The Linux packages are built from commit `ff999eab1953a5756660555f23f76004471b1870`. It is the source of the Windows and Mac version (`f3d2d874`) with corrected import lines in two files, without which it does not compile on Linux. Nothing else differs.
+
 **Install on Windows:** quit rdLog, then download one of the two installers below and run it. Your logbook, settings and registration stay as they are.
 - `rdLog-3.0.22-windows-x86_64-current-user-setup.exe` installs for your Windows account only, in `%LOCALAPPDATA%\rdLog`. No administrator rights are needed. Choose this one if you are unsure.
 - `rdLog-3.0.22-windows-x86_64-all-users-setup.exe` installs for everyone on the PC, in `%ProgramFiles%\rdLog`, and asks for administrator rights.
@@ -44,10 +50,14 @@ The installers are not code-signed, so Windows SmartScreen may warn on first run
 
 **Install on macOS:** quit rdLog, download `rdLog-3.0.22-macOS-arm64.dmg` below, open it and drag rdLog to Applications, replacing the older version. Your logbook, settings and registration stay as they are. The app is signed and notarized by Apple.
 
+**Install on Linux:** quit rdLog, download `rdLog-3.0.22-Linux-x64.deb` and install it with `sudo apt install ./rdLog-3.0.22-Linux-x64.deb`; apt installs the system libraries it needs. Your logbook, settings and registration stay as they are. Start **rdLog** from the applications menu or run `rdlog`. To run rdLog without installing it, unpack `rdLog-3.0.22-Linux-x64.tar.gz` anywhere and start `om0rx-xlog-prototype-linux-amd64/bin/xlog-prototype`. The Linux files are not signed: compare their SHA-256 with the list below.
+
 SHA-256:
 - `rdLog-3.0.22-windows-x86_64-current-user-setup.exe`: `e7122387ebff272c59fa09008964ad6276f05e6c4f5c69b5f7fe5f2348900e09`
 - `rdLog-3.0.22-windows-x86_64-all-users-setup.exe`: `251d0b8aa7ffd6967f74ab50c727fe6ad3aceacacc52c523936db6e6327a7f74`
 - `rdLog-3.0.22-macOS-arm64.dmg`: `4289a893774d5bf95341dd553f92bde6291d83317301aa57cb182f68690ca86e`
+- `rdLog-3.0.22-Linux-x64.deb`: `2945780b73430c49a240268d53efa51c5cff2b5bbd7517c4a9acfaaffc19bcec`
+- `rdLog-3.0.22-Linux-x64.tar.gz`: `3e1095be709678a11f0c3afc620c5c66a43d5802d4d6efb8270ae2ab2f37cb7a`
 
 The unchanged source archives of the bundled Hamlib helpers (`hamlib-4.7.2.tar.gz`, GPL/LGPL) and libusb (`libusb-1.0.30.tar.bz2`, LGPL) are attached to this release, as their licences require.
 

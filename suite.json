@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-28T23:42:22Z",
+  "updated": "2026-12-29T00:38:37Z",
   "site": "https://rdsuite.om0rx.com",
   "apps": [
     {
@@ -24,10 +24,10 @@
           "tag": "rdLog-3.0.22",
           "date": "2026-12-28T23:39:35Z",
           "notes": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.22",
-          "source_commit": "f3d2d87424301270390392f77b8ac616e62479e8",
           "source_commits": {
             "windows": "f3d2d87424301270390392f77b8ac616e62479e8",
-            "macos": "f3d2d87424301270390392f77b8ac616e62479e8"
+            "macos": "f3d2d87424301270390392f77b8ac616e62479e8",
+            "linux": "ff999eab1953a5756660555f23f76004471b1870"
           },
           "checksums": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.22/SHA256SUMS",
           "provenance": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.22/PROVENANCE.json",
@@ -60,6 +60,24 @@
               "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.22/rdLog-3.0.22-macOS-arm64.dmg",
               "sha256": "4289a893774d5bf95341dd553f92bde6291d83317301aa57cb182f68690ca86e",
               "size": 40324342
+            },
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "format": "deb",
+              "file": "rdLog-3.0.22-Linux-x64.deb",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.22/rdLog-3.0.22-Linux-x64.deb",
+              "sha256": "2945780b73430c49a240268d53efa51c5cff2b5bbd7517c4a9acfaaffc19bcec",
+              "size": 67859372
+            },
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "format": "tar.gz",
+              "file": "rdLog-3.0.22-Linux-x64.tar.gz",
+              "url": "https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/download/rdLog-3.0.22/rdLog-3.0.22-Linux-x64.tar.gz",
+              "sha256": "3e1095be709678a11f0c3afc620c5c66a43d5802d4d6efb8270ae2ab2f37cb7a",
+              "size": 89722712
             }
           ]
         },
