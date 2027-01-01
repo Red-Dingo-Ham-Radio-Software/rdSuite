@@ -15,7 +15,7 @@ rdSkimmer by OM0RX is a CW skimmer for FlexRadio, TCI radios, receive-only SDRs 
 
 **AetherSDR over TCI**
 - **When AetherSDR refuses the IQ data, rdSkimmer now says so and what to check:** a slice is open in AetherSDR, and IQ 1 is off in its DAX IQ panel. Then start again. If it still refuses, restart AetherSDR. AetherSDR does not tell rdSkimmer the reason, but its log can. We can't promise that these steps cure every refusal.
-- **While rdSkimmer receives, AetherSDR shows IQ 1 as On.** That is the stream for rdSkimmer, so leave it on. If it is switched off, rdSkimmer now asks for the data once more. Until now it disconnected, and AetherSDR could then send nothing until it was restarted.
+- **While rdSkimmer receives, AetherSDR shows IQ 1 as On.** That is the stream for rdSkimmer, so leave it on. If it is switched off, rdSkimmer now asks for the data once more. Until now it disconnected. In our simulation, AetherSDR could then send nothing until it was restarted; we have not confirmed this in AetherSDR itself.
 
 **Diagnostics**
 - Settings, Diagnostics now also shows what arrives from the radio, what was wrong with it, how much of it reached the decoder and when it last read text. Press "Save diagnostics…" while receiving and send us the file if nothing is decoded.
