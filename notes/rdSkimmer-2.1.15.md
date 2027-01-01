@@ -2,9 +2,10 @@
 
 rdSkimmer by OM0RX is a CW skimmer for FlexRadio, TCI radios, receive-only SDRs and Icom, Yaesu, Kenwood and Elecraft radios on USB. It is part of rdSuite, ham radio software developed by Oliver OM0RX.
 
-**AetherSDR: each station once**
-- **No second copy of a spot.** AetherSDR can get rdSkimmer's spots by two ways: over TCI ("Show spots on the radio's panadapter") and through its SpotHub, Cluster. With both on, every new spot stood there twice until AetherSDR's Spot Lifetime ended. rdSkimmer now removes the second copy two to four seconds after the spot.
+**AetherSDR: fewer double spots**
+- **The second copy of our own spot goes.** AetherSDR can get rdSkimmer's spots by two ways: over TCI ("Show spots on the radio's panadapter") and through its SpotHub, Cluster. With both on, every new spot stood there twice until AetherSDR's Spot Lifetime ended. rdSkimmer now removes the second copy two to four seconds after the spot.
 - **Another program's spot goes too** if it has the same call within 100 Hz.
+- **A station can still stand there twice** when both ways are on, rdSkimmer passes the spots of a remote cluster on to local programs (off by default), and another spotter reports the same call more than 100 Hz away.
 - **After a crash:** spots that rdSkimmer left in AetherSDR go when it spots the same station again within 100 Hz. You can also clear them in AetherSDR.
 
 **AetherSDR: 96 kHz where 192 kHz is not possible**
