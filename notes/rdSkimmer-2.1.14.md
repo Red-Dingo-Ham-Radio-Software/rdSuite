@@ -8,6 +8,7 @@ rdSkimmer by OM0RX is a CW skimmer for FlexRadio, TCI radios, receive-only SDRs 
 - **You see when data is missing.** From 1 % on, the status line at the bottom says, for example: "Losing 8% of the radio's data. Try a network cable instead of Wi-Fi." Settings, Diagnostics shows the share too. The command-line version does not show it.
 - **Spots are more careful meanwhile.** While data is missing, a call must be read two more times before it is spotted, so spots come a little later.
 - **Wrong time stamps no longer stop the decoding.** If the data arrives complete but the radio's time stamps are wrong, the decoder now goes on. In our simulation one wrong time stamp a second was enough to leave no text at all.
+- **After a change of frequency** rdSkimmer now always waits for the radio before it reads on. On a busy computer it could miss that now and then.
 
 **Crash in text fields**
 - On macOS with Writing Tools, rdSkimmer could crash shortly after you typed in a text field and closed its window, for example in Settings. This is corrected.
@@ -17,6 +18,9 @@ rdSkimmer by OM0RX is a CW skimmer for FlexRadio, TCI radios, receive-only SDRs 
 
 **Diagnostics**
 - Settings, Diagnostics now also shows what arrives from the radio, what was wrong with it, how much of it reached the decoder and when it last read text. Press "Save diagnostics…" while receiving and send us the file if nothing is decoded.
+
+**Narrow window**
+- At the smallest width the Settings button stays whole, and the clock is hidden.
 
 **First start**
 - **No radio address until you choose one.** A new installation no longer connects to a FlexRadio before you have chosen yours. Until now it tried a built-in address. Your saved settings stay as they are.
